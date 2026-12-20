@@ -1,0 +1,43 @@
+
+11. Printing statistics.
+
+=== rv32_npu_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    29447        - wires
+    34528        - wire bits
+      306        - public wires
+     5387        - public wire bits
+       16        - ports
+      360        - port bits
+    31744 1.14E+04 cells
+       18        -   $scopeinfo
+     1144  337.379   AND2_X1
+      353  138.805   AND3_X1
+       74   32.735   AND4_X1
+     3374  995.033   AOI21_X1
+     1641  564.609   AOI22_X1
+     2495  3188.49   DFFRNQ_X1
+     2427  357.876   INV_X1
+      183  116.933   MUX2_X1
+     3899  766.575   NAND2_X1
+      636  187.564   NAND3_X1
+      174   59.867   NAND4_X1
+     5065   995.82   NOR2_X1
+      607  179.012   NOR3_X1
+       95   32.686   NOR4_X1
+     4424  1.3E+03   OAI21_X1
+      888  305.529   OAI22_X1
+      347  102.334   OR2_X1
+      282  110.887   OR3_X1
+       18    7.963   OR4_X1
+     2304 1.02E+03   XNOR2_X1
+     1296  573.309   XOR2_X1
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\rv32_npu_core': 11377.311744
+     of which used for sequential elements: 3188.490240 (28.02%)
+

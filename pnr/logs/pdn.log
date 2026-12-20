@@ -1,0 +1,31 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== 1. READ LIBRARY AND CTS DATABASE =====
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== 2. CONNECT STANDARD CELL POWER PINS =====
+
+===== 3. DEFINE VOLTAGE DOMAIN =====
+
+===== 4. DEFINE PDN GRID =====
+
+===== 5. CREATE M1 FOLLOWPIN RAILS =====
+[WARNING PDN-0211] Option -starts_with cannot be used with -followpins and will be ignored.
+
+===== 6. CREATE MINT1 POWER STRAPS =====
+
+===== 7. CREATE MINT2 POWER STRAPS =====
+
+===== 8. CONNECT M1 TO MINT1 =====
+
+===== 9. CONNECT MINT1 TO MINT2 =====
+
+===== 10. GENERATE POWER GRID =====
+[WARNING PDN-1024] -verbose has been deprecated.
+[INFO PDN-0001] Inserting grid: core_grid
+[WARNING PDN-0178] Remaining channel (2.0480, 2.2760) - (170.6240, 170.5240) on M1 for nets: VDD, VSS
+[ERROR PDN-0179] Unable to repair all channels.
+Error: pdn.tcl, 89 PDN-0179

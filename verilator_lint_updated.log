@@ -1,0 +1,34 @@
+%Warning-EOFNEWLINE: pe.v:22:10: Missing newline at end of file (POSIX 3.206).
+                               : ... Suggest add newline.
+   22 | endmodule
+      |          ^
+                     ... For warning description see https://verilator.org/warn/EOFNEWLINE?v=5.020
+                     ... Use "/* verilator lint_off EOFNEWLINE */" and lint_on around source to disable this message.
+%Warning-EOFNEWLINE: rv32_core.v:267:10: Missing newline at end of file (POSIX 3.206).
+                                       : ... Suggest add newline.
+  267 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rv32_npu_core.v:39:10: Missing newline at end of file (POSIX 3.206).
+                                          : ... Suggest add newline.
+   39 | endmodule
+      |          ^
+%Warning-UNUSEDSIGNAL: npu.v:25:37: Bits of signal are not used: 'cfg_k'[31:12]
+                                  : ... note: In instance 'rv32_npu_core.u_npu'
+   25 |     reg [31:0] cfg_a, cfg_b, cfg_c, cfg_k, cfg_ldb, cfg_ctrl;
+      |                                     ^~~~~
+%Warning-UNUSEDSIGNAL: npu.v:25:53: Bits of signal are not used: 'cfg_ctrl'[31:7]
+                                  : ... note: In instance 'rv32_npu_core.u_npu'
+   25 |     reg [31:0] cfg_a, cfg_b, cfg_c, cfg_k, cfg_ldb, cfg_ctrl;
+      |                                                     ^~~~~~~~
+%Warning-UNUSEDSIGNAL: npu.v:116:18: Bits of signal are not used: 'a_out'[127:120,95:88,63:56,31:24]
+                                   : ... note: In instance 'rv32_npu_core.u_npu'
+  116 |     wire [127:0] a_out, b_out;
+      |                  ^~~~~
+%Warning-UNUSEDSIGNAL: npu.v:116:25: Bits of signal are not used: 'b_out'[127:96]
+                                   : ... note: In instance 'rv32_npu_core.u_npu'
+  116 |     wire [127:0] a_out, b_out;
+      |                         ^~~~~
+%Warning-UNUSEDSIGNAL: rv32_core.v:29:17: Bits of signal are not used: 'idex_f7'[6:5]
+                                        : ... note: In instance 'rv32_npu_core.u_core'
+   29 |     reg  [6:0]  idex_f7;
+      |                 ^~~~~~~

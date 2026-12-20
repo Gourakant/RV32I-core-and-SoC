@@ -1,0 +1,42 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== 1. READ LIBERTY =====
+
+===== 2. READ TECHNOLOGY LEF =====
+[INFO ODB-0227] LEF file: pnr/tech/NanGate_15nm_OCL.tech.experimental.lef, created 14 layers, 5 vias
+
+===== 3. READ STANDARD-CELL LEF =====
+[INFO ODB-0227] LEF file: 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/back_end/lef/NanGate_15nm_OCL.macro.lef, created 76 library cells
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== 4. READ MAPPED NETLIST =====
+
+===== 5. LINK DESIGN =====
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== 6. READ TIMING CONSTRAINTS =====
+
+===== 7. INITIALIZE FLOORPLAN =====
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.048, 2.304).
+[INFO IFP-0001] Added 219 rows of 2634 site NanGate_15nm_OCL.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 172.651 172.651 ) um
+[INFO IFP-0101] Core BBox: (  2.048  2.304 ) ( 170.624 170.496 ) um
+[INFO IFP-0102] Core area:                        28353.135 um^2
+[INFO IFP-0103] Total instances area:             11377.312 um^2
+[INFO IFP-0104] Effective utilization:                0.401
+[INFO IFP-0105] Number of instances:                  31726
+
+===== 8. GENERATE ROUTING TRACKS =====
+
+===== 9. REPORT DESIGN AREA =====
+Design area 11377 um^2 40% utilization.
+
+===== 10. SAVE FLOORPLAN DATABASE =====
+
+===== 11. EXPORT FLOORPLAN DEF =====
+
+===== FLOORPLAN SCRIPT COMPLETED =====

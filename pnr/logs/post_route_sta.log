@@ -1,0 +1,145 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+[WARNING EST-0018] wire capacitance for corner default is zero. Use the set_wire_rc command to set wire resistance and capacitance.
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _61867_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clk (rise edge)
+   0.000    0.000   clock network delay (propagated)
+2000.000 2000.000 v input external delay
+   0.000 2000.000 v rst (in)
+ 208.753 2208.753 ^ _36343_/ZN (INV_X1)
+ 393.214 2601.967 v _36657_/ZN (NAND2_X1)
+ 159.243 2761.210 ^ _49063_/ZN (NOR2_X1)
+  10.829 2772.039 ^ _49078_/Z (AND2_X1)
+   0.000 2772.039 ^ _61867_/D (DFFRNQ_X1)
+         2772.039   data arrival time
+
+10000.000 10000.000   clock core_clk (rise edge)
+  35.391 10035.392   clock network delay (propagated)
+-200.000 9835.392   clock uncertainty
+   0.000 9835.392   clock reconvergence pessimism
+         9835.392 ^ _61867_/CLK (DFFRNQ_X1)
+  -7.860 9827.531   library setup time
+         9827.531   data required time
+-----------------------------------------------------------
+         9827.531   data required time
+         -2772.039   data arrival time
+-----------------------------------------------------------
+         7055.493   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _61865_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clk (rise edge)
+   0.000    0.000   clock network delay (propagated)
+2000.000 2000.000 v input external delay
+   0.000 2000.000 v rst (in)
+ 208.753 2208.753 ^ _36343_/ZN (INV_X1)
+ 393.214 2601.967 v _36657_/ZN (NAND2_X1)
+ 159.243 2761.210 ^ _49063_/ZN (NOR2_X1)
+  10.829 2772.039 ^ _49076_/Z (AND2_X1)
+   0.000 2772.039 ^ _61865_/D (DFFRNQ_X1)
+         2772.039   data arrival time
+
+10000.000 10000.000   clock core_clk (rise edge)
+  35.711 10035.711   clock network delay (propagated)
+-200.000 9835.711   clock uncertainty
+   0.000 9835.711   clock reconvergence pessimism
+         9835.711 ^ _61865_/CLK (DFFRNQ_X1)
+  -7.819 9827.892   library setup time
+         9827.892   data required time
+-----------------------------------------------------------
+         9827.892   data required time
+         -2772.039   data arrival time
+-----------------------------------------------------------
+         7055.853   slack (MET)
+
+
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _62107_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clk (rise edge)
+   0.000    0.000   clock network delay (propagated)
+2000.000 2000.000 v input external delay
+   0.000 2000.000 v rst (in)
+ 208.753 2208.753 ^ _36343_/ZN (INV_X1)
+ 393.214 2601.967 v _36657_/ZN (NAND2_X1)
+ 159.243 2761.210 ^ _49063_/ZN (NOR2_X1)
+  10.829 2772.039 ^ _49920_/Z (AND2_X1)
+   0.000 2772.039 ^ _62107_/D (DFFRNQ_X1)
+         2772.039   data arrival time
+
+10000.000 10000.000   clock core_clk (rise edge)
+  35.711 10035.711   clock network delay (propagated)
+-200.000 9835.711   clock uncertainty
+   0.000 9835.711   clock reconvergence pessimism
+         9835.711 ^ _62107_/CLK (DFFRNQ_X1)
+  -7.819 9827.892   library setup time
+         9827.892   data required time
+-----------------------------------------------------------
+         9827.892   data required time
+         -2772.039   data arrival time
+-----------------------------------------------------------
+         7055.853   slack (MET)
+
+
+Startpoint: _61705_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _61706_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clk (rise edge)
+  36.075   36.075   clock network delay (propagated)
+   0.000   36.075 ^ _61705_/CLK (DFFRNQ_X1)
+  13.654   49.729 ^ _61705_/Q (DFFRNQ_X1)
+   2.130   51.859 v _48250_/ZN (NAND2_X1)
+   1.745   53.604 ^ _48257_/ZN (NAND2_X1)
+   1.844   55.449 v _48260_/ZN (AOI21_X1)
+   0.000   55.449 v _61706_/D (DFFRNQ_X1)
+           55.449   data arrival time
+
+   0.000    0.000   clock core_clk (rise edge)
+  56.137   56.137   clock network delay (propagated)
+ 200.000  256.137   clock uncertainty
+  -7.245  248.893   clock reconvergence pessimism
+          248.893 ^ _61706_/CLK (DFFRNQ_X1)
+   3.923  252.816   library hold time
+          252.816   data required time
+-----------------------------------------------------------
+          252.816   data required time
+          -55.449   data arrival time
+-----------------------------------------------------------
+         -197.368   slack (VIOLATED)
+
+
+worst slack max 7055.49
+worst slack min -197.37
+tns max 0.00
+Clock core_clk
+  56.49 source latency _62313_/CLK ^
+ -35.37 target latency _62335_/CLK ^
+ 200.00 clock uncertainty
+  -7.24 CRPR
+--------------
+ 213.88 setup skew
+
+Design area 11993 um^2 41% utilization.

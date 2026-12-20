@@ -1,0 +1,36 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== GLOBAL CONNECT =====
+global_connect [-force] [-verbose]  
+
+===== ADD GLOBAL CONNECTION =====
+add_global_connection [-net net_name] [-inst_pattern inst_name_pattern]
+   [-pin_pattern pin_name_pattern] [(-power|-ground)] [-region region_name]
+   [-defer_connection] 
+
+
+===== VOLTAGE DOMAIN =====
+set_voltage_domain -name domain_name -power power_net_name -ground
+   ground_net_name [-region region_name]
+   [-secondary_power secondary_power_net_name]
+   [-switched_power switched_power_net_name] 
+
+===== PDN GRID =====
+define_pdn_grid [-name <name>] [-macro] [-existing]
+   [-grid_over_pg_pins|-grid_over_boundary]
+   [-voltage_domains <list_of_voltage_domains>]
+   [-orient <list_of_valid_orientations>] [-instances <list_of_instances>]
+   [-cells <list_of_cell_names> ] [-default] [-halo <list_of_halo_values>]
+   [-pins <list_of_pin_layers>] [-starts_with (POWER|GROUND)]
+   [-obstructions <list_of_layers>] [-power_switch_cell <name>]
+   [-power_control <signal_name>] [-power_control_network (STAR|DAISY)]
+   [-connect_to_pads] [-connect_to_pad_layers layers] 
+
+
+===== PDN CHECK =====
+check_power_grid -net power_net [-error_file error_file] [-floorplanning]
+   [-dont_require_terminals] 
+

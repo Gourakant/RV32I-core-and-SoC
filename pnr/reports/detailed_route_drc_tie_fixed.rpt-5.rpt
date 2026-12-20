@@ -1,0 +1,4158 @@
+violation type: Short
+	srcs: net:_27235_ net:u_core.rf\[15\][19]
+	bbox = (4.0180, 145.2980) - (4.0460, 145.3260) on Layer MINT1
+violation type: Short
+	srcs: net:_27235_ net:u_core.rf\[15\][19]
+	bbox = (4.0180, 145.2980) - (4.0460, 145.4540) on Layer MINT1
+violation type: Short
+	srcs: net:_27235_ net:u_core.rf\[15\][19]
+	bbox = (4.0180, 145.4260) - (4.0460, 145.4540) on Layer MINT1
+violation type: Short
+	srcs: net:_27235_ net:u_core.ifid_instr[7]
+	bbox = (4.4020, 145.2980) - (4.4300, 145.3260) on Layer MINT1
+violation type: Short
+	srcs: net:_27746_ net:_27748_
+	bbox = (4.5300, 36.8180) - (4.5580, 36.8460) on Layer MINT1
+violation type: Short
+	srcs: net:_12208_ net:_27235_
+	bbox = (4.5300, 145.2980) - (4.5580, 145.3260) on Layer MINT1
+violation type: Short
+	srcs: net:_14490_ net:_14495_
+	bbox = (4.6580, 37.4580) - (4.6860, 37.4860) on Layer MINT1
+violation type: Short
+	srcs: net:_27234_ net:u_core.rf\[11\][19]
+	bbox = (4.7860, 144.9140) - (4.8140, 144.9420) on Layer MINT1
+violation type: Short
+	srcs: net:_27234_ net:u_core.rf\[11\][19]
+	bbox = (4.9140, 145.1060) - (4.9420, 145.1340) on Layer MINT1
+violation type: Short
+	srcs: net:_12208_ net:_27234_
+	bbox = (4.9140, 145.2340) - (4.9420, 145.2620) on Layer MINT1
+violation type: Short
+	srcs: net:_27236_ net:u_core.ifid_instr[8]
+	bbox = (5.0280, 145.5540) - (5.0700, 145.5820) on Layer MINT1
+violation type: Short
+	srcs: net:_27236_ net:u_core.ifid_instr[8]
+	bbox = (5.0420, 145.5540) - (5.0700, 145.5820) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[16] net:u_core.ifid_instr[17]
+	bbox = (5.7460, 145.8100) - (5.7740, 145.8380) on Layer MINT1
+violation type: Short
+	srcs: net:_27236_ net:u_core.ifid_instr[17]
+	bbox = (6.3220, 145.8100) - (6.3500, 145.8380) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:u_core.rf\[4\][6]
+	bbox = (7.7300, 112.5940) - (7.7580, 112.6220) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:_26473_
+	bbox = (7.7940, 112.4660) - (7.8220, 112.4940) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:_26473_
+	bbox = (7.7940, 112.4660) - (7.9000, 112.4940) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:_26472_
+	bbox = (7.9720, 112.4660) - (8.0280, 112.4940) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:_26472_
+	bbox = (7.9860, 112.4660) - (8.0140, 112.4940) on Layer MINT1
+violation type: Short
+	srcs: net:_26470_ net:u_core.rf\[4\][6]
+	bbox = (8.0500, 112.4660) - (8.0780, 112.4940) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_27731_
+	bbox = (10.4180, 37.1380) - (10.4460, 37.1660) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_27731_
+	bbox = (10.4180, 37.1380) - (10.4460, 37.2300) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_27731_
+	bbox = (10.4180, 37.2020) - (10.4460, 37.2300) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:u_core.rf\[31\][29]
+	bbox = (14.0020, 56.3380) - (14.0300, 56.3660) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_27782_
+	bbox = (14.1300, 56.7220) - (14.1580, 56.7500) on Layer MINT1
+violation type: Short
+	srcs: net:_13255_ net:u_core.ifid_instr[17]
+	bbox = (18.1620, 108.7540) - (18.1900, 108.7820) on Layer MINT1
+violation type: Short
+	srcs: net:_11351_ net:_13161_
+	bbox = (18.2260, 59.8580) - (18.2540, 59.8860) on Layer MINT1
+violation type: Short
+	srcs: net:_14705_ net:u_core.ifid_instr[17]
+	bbox = (18.2260, 60.5620) - (18.2540, 60.5900) on Layer MINT1
+violation type: Short
+	srcs: net:_11351_ net:u_core.rf\[23\][4]
+	bbox = (18.6740, 60.1780) - (18.7020, 60.2060) on Layer MINT1
+violation type: Short
+	srcs: net:_15081_ net:_22685_
+	bbox = (19.6980, 43.6020) - (19.7260, 43.6300) on Layer MINT1
+violation type: Short
+	srcs: net:_11726_ net:u_core.ifid_instr[17]
+	bbox = (20.4020, 78.3540) - (20.4300, 78.3820) on Layer MINT1
+violation type: Short
+	srcs: net:_12014_ net:_27068_
+	bbox = (21.4900, 157.5860) - (21.5180, 157.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_13150_ net:_26357_
+	bbox = (22.4500, 45.8420) - (22.4780, 45.8700) on Layer MINT1
+violation type: Short
+	srcs: net:_13149_ net:_26354_
+	bbox = (22.6280, 45.5860) - (22.6840, 45.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_13149_ net:_26354_
+	bbox = (22.6420, 45.5860) - (22.6700, 45.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_26354_ net:_26356_
+	bbox = (22.7700, 45.4580) - (22.7980, 45.4860) on Layer MINT1
+violation type: Short
+	srcs: net:_13149_ net:_26356_
+	bbox = (22.7700, 45.5860) - (22.7980, 45.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_13149_ net:u_core.rf\[1\][4]
+	bbox = (22.8840, 45.5860) - (22.9260, 45.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_13149_ net:u_core.rf\[1\][4]
+	bbox = (22.8980, 45.5860) - (22.9260, 45.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_24601_ net:_26749_
+	bbox = (22.9620, 86.4820) - (22.9900, 86.5100) on Layer MINT1
+violation type: Short
+	srcs: net:_13163_ net:_13164_
+	bbox = (23.3320, 58.5780) - (23.3880, 58.6060) on Layer MINT1
+violation type: Short
+	srcs: net:_13163_ net:_13164_
+	bbox = (23.3460, 58.5780) - (23.3740, 58.6060) on Layer MINT1
+violation type: Short
+	srcs: net:_13166_ net:u_core.ifid_instr[23]
+	bbox = (23.4100, 58.7700) - (23.4380, 58.7980) on Layer MINT1
+violation type: Short
+	srcs: net:_11764_ net:u_core.rf\[24\][11]
+	bbox = (24.2420, 99.8580) - (24.2700, 99.8860) on Layer MINT1
+violation type: Short
+	srcs: net:_13569_ net:u_core.rf\[18\][11]
+	bbox = (24.4980, 86.7380) - (24.5260, 86.7660) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[17] net:u_core.rf\[24\][11]
+	bbox = (24.9460, 99.9220) - (24.9740, 99.9500) on Layer MINT1
+violation type: Short
+	srcs: net:_13809_ net:u_core.ifid_instr[20]
+	bbox = (24.9460, 152.7220) - (24.9740, 152.7500) on Layer MINT1
+violation type: Short
+	srcs: net:_13397_ net:_22752_
+	bbox = (25.1380, 122.1300) - (25.1660, 122.1580) on Layer MINT1
+violation type: Short
+	srcs: net:_11577_ net:_11578_
+	bbox = (25.1380, 127.5700) - (25.1660, 127.5980) on Layer MINT1
+violation type: Short
+	srcs: net:_11577_ net:_11578_
+	bbox = (25.1380, 127.5700) - (25.1660, 127.7260) on Layer MINT1
+violation type: Short
+	srcs: net:_11577_ net:_11578_
+	bbox = (25.1380, 127.6980) - (25.1660, 127.7260) on Layer MINT1
+violation type: Short
+	srcs: net:_11591_ net:_22752_
+	bbox = (25.4580, 122.0020) - (25.4860, 122.0300) on Layer MINT1
+violation type: Short
+	srcs: net:_13809_ net:_24787_
+	bbox = (25.4580, 152.6260) - (25.4860, 152.6540) on Layer MINT1
+violation type: Short
+	srcs: net:_13809_ net:_24787_
+	bbox = (25.5860, 152.5940) - (25.6140, 152.6220) on Layer MINT1
+violation type: Short
+	srcs: net:_13809_ net:_13810_
+	bbox = (25.7140, 153.0420) - (25.7420, 153.0700) on Layer MINT1
+violation type: Short
+	srcs: net:_11585_ net:u_core.ifid_instr[9]
+	bbox = (25.7780, 132.6160) - (25.8060, 132.6640) on Layer MINT1
+violation type: Short
+	srcs: net:_11585_ net:u_core.ifid_instr[9]
+	bbox = (25.7780, 132.6260) - (25.8060, 132.6540) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.rf\[11\][3] net:clknet_8_76__leaf_clk
+	bbox = (25.8420, 111.8900) - (25.8700, 111.9180) on Layer MINT1
+violation type: Short
+	srcs: net:_13810_ net:_24787_
+	bbox = (25.8420, 153.4260) - (25.8700, 153.4540) on Layer MINT1
+violation type: Short
+	srcs: net:_11584_ net:_26583_
+	bbox = (26.2260, 133.5220) - (26.2540, 133.5500) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.rf\[26\][24] net:u_core.rf\[27\][24]
+	bbox = (28.4020, 155.4740) - (28.4300, 155.5020) on Layer MINT1
+violation type: Short
+	srcs: net:_11551_ net:u_core.ifid_instr[15]
+	bbox = (30.3860, 128.5940) - (30.4140, 128.6220) on Layer MINT1
+violation type: Short
+	srcs: net:_26591_ net:u_core.ifid_instr[17]
+	bbox = (30.7060, 132.0500) - (30.7340, 132.0780) on Layer MINT1
+violation type: Short
+	srcs: net:_11551_ net:u_core.rf\[9\][8]
+	bbox = (30.7700, 128.4020) - (30.7980, 128.4300) on Layer MINT1
+violation type: Short
+	srcs: net:_26586_ net:_26591_
+	bbox = (30.8340, 132.1780) - (30.8620, 132.2060) on Layer MINT1
+violation type: Short
+	srcs: net:_12510_ net:_27539_
+	bbox = (30.9620, 86.4820) - (30.9900, 86.5100) on Layer MINT1
+violation type: Short
+	srcs: net:_12510_ net:_27539_
+	bbox = (30.9620, 86.4820) - (31.0540, 86.5100) on Layer MINT1
+violation type: Short
+	srcs: net:_12510_ net:_27539_
+	bbox = (31.0260, 86.4820) - (31.0540, 86.5100) on Layer MINT1
+violation type: Short
+	srcs: net:_24601_ net:_26586_
+	bbox = (31.2820, 132.1780) - (31.3100, 132.2060) on Layer MINT1
+violation type: Short
+	srcs: net:_14705_ net:_14945_
+	bbox = (31.4100, 46.8020) - (31.4380, 46.8300) on Layer MINT1
+violation type: Short
+	srcs: net:_27582_ net:u_core.rf\[5\][25]
+	bbox = (31.5380, 72.8500) - (31.5660, 72.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_13218_ net:_26422_
+	bbox = (31.6020, 44.3700) - (31.6300, 44.3980) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[25\][27]
+	bbox = (31.6560, 59.3460) - (31.6940, 59.3740) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[25\][27]
+	bbox = (31.6660, 59.3360) - (31.6940, 59.3740) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[25\][27]
+	bbox = (31.6660, 59.3460) - (31.6940, 59.3740) on Layer MINT1
+violation type: Short
+	srcs: net:_14261_ net:u_core.rf\[22\][24]
+	bbox = (32.1140, 152.4020) - (32.1420, 152.4300) on Layer MINT1
+violation type: Short
+	srcs: net:_11105_ net:u_core.memwb_result[17]
+	bbox = (32.4340, 149.5860) - (32.4620, 149.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_11105_ net:_15004_
+	bbox = (32.4340, 149.7140) - (32.4620, 149.7420) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[10\][27]
+	bbox = (32.8820, 50.2580) - (32.9100, 50.2860) on Layer MINT1
+violation type: Short
+	srcs: net:_27615_ net:u_core.rf\[22\][26]
+	bbox = (35.6980, 19.0900) - (35.7260, 19.1180) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:u_core.rf\[12\][12]
+	bbox = (36.3880, 72.4020) - (36.4440, 72.4300) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:u_core.rf\[12\][12]
+	bbox = (36.4020, 72.4020) - (36.4300, 72.4300) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_26809_
+	bbox = (36.4660, 72.4020) - (36.4940, 72.4300) on Layer MINT1
+violation type: Short
+	srcs: net:_24599_ net:_26809_
+	bbox = (36.5300, 72.2100) - (36.5580, 72.2380) on Layer MINT1
+violation type: Short
+	srcs: net:_26807_ net:u_core.ifid_instr[9]
+	bbox = (37.0420, 72.8500) - (37.0700, 72.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_26807_ net:u_core.ifid_instr[9]
+	bbox = (37.0420, 72.8500) - (37.1340, 72.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_24594_ net:_26807_
+	bbox = (37.1060, 72.7220) - (37.1340, 72.7500) on Layer MINT1
+violation type: Short
+	srcs: net:_26807_ net:u_core.ifid_instr[9]
+	bbox = (37.1060, 72.8500) - (37.1340, 72.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_13584_ net:u_core.ifid_instr[9]
+	bbox = (37.2200, 72.7860) - (37.2760, 72.8140) on Layer MINT1
+violation type: Short
+	srcs: net:_13584_ net:u_core.ifid_instr[9]
+	bbox = (37.2340, 72.7860) - (37.2620, 72.8140) on Layer MINT1
+violation type: Short
+	srcs: net:_26809_ net:u_core.rf\[13\][12]
+	bbox = (37.4260, 72.3380) - (37.4540, 72.3660) on Layer MINT1
+violation type: Short
+	srcs: net:_11398_ net:u_core.rf\[12\][5]
+	bbox = (37.6680, 41.1700) - (37.7100, 41.1980) on Layer MINT1
+violation type: Short
+	srcs: net:_11398_ net:u_core.rf\[12\][5]
+	bbox = (37.6820, 41.1700) - (37.7100, 41.1980) on Layer MINT1
+violation type: Short
+	srcs: net:_14442_ net:_24595_
+	bbox = (37.7460, 55.5700) - (37.7740, 55.5980) on Layer MINT1
+violation type: Short
+	srcs: net:_14442_ net:_24595_
+	bbox = (37.7460, 55.5700) - (37.7740, 55.6080) on Layer MINT1
+violation type: Short
+	srcs: net:_14442_ net:_24595_
+	bbox = (37.7460, 55.5700) - (37.7840, 55.5980) on Layer MINT1
+violation type: Short
+	srcs: net:_14442_ net:_24595_
+	bbox = (37.7460, 55.5700) - (37.7880, 55.5980) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.rf\[13\][12] net:u_core.rf\[9\][12]
+	bbox = (37.8740, 72.0180) - (37.9020, 72.0460) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[9\][12]
+	bbox = (37.8740, 72.1460) - (37.9020, 72.1740) on Layer MINT1
+violation type: Short
+	srcs: net:_14454_ net:_24595_
+	bbox = (38.1300, 56.0180) - (38.1580, 56.0460) on Layer MINT1
+violation type: Short
+	srcs: net:_13586_ net:_14945_
+	bbox = (38.1940, 73.5540) - (38.2220, 73.5820) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[13\][12]
+	bbox = (38.3860, 72.1460) - (38.4140, 72.1740) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[13\][12]
+	bbox = (38.3860, 72.1460) - (38.4780, 72.1740) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[13\][12]
+	bbox = (38.4500, 72.1460) - (38.4780, 72.1740) on Layer MINT1
+violation type: Short
+	srcs: net:_06844_ net:u_core.memwb_rd[3]
+	bbox = (40.3060, 128.9780) - (40.3340, 129.0060) on Layer MINT1
+violation type: Short
+	srcs: net:_08033_ net:_25632_
+	bbox = (40.6260, 131.3460) - (40.6540, 131.3740) on Layer MINT1
+violation type: Short
+	srcs: net:_14909_ net:_25632_
+	bbox = (41.3300, 131.0260) - (41.3580, 131.0540) on Layer MINT1
+violation type: Short
+	srcs: net:_24827_ net:u_core.memwb_rd[3]
+	bbox = (42.7880, 128.5940) - (42.8300, 128.6220) on Layer MINT1
+violation type: Short
+	srcs: net:_24827_ net:u_core.memwb_rd[3]
+	bbox = (42.8020, 128.5940) - (42.8300, 128.6220) on Layer MINT1
+violation type: Short
+	srcs: net:_24825_ net:_24827_
+	bbox = (42.8020, 128.6580) - (42.8300, 128.6860) on Layer MINT1
+violation type: Short
+	srcs: net:_25633_ net:u_core.rf\[11\][0]
+	bbox = (45.2880, 51.8480) - (45.3260, 51.8540) on Layer MINT1
+violation type: Short
+	srcs: net:_25633_ net:u_core.rf\[11\][0]
+	bbox = (45.2980, 51.8480) - (45.3260, 51.8540) on Layer MINT1
+violation type: Short
+	srcs: net:_14480_ net:clknet_8_49__leaf_clk
+	bbox = (46.1940, 58.3860) - (46.2220, 58.4140) on Layer MINT1
+violation type: Short
+	srcs: net:_14480_ net:clknet_8_49__leaf_clk
+	bbox = (46.1940, 58.3860) - (46.2860, 58.4140) on Layer MINT1
+violation type: Short
+	srcs: net:_14480_ net:clknet_8_49__leaf_clk
+	bbox = (46.2580, 58.3860) - (46.2860, 58.4140) on Layer MINT1
+violation type: Short
+	srcs: net:_14480_ net:u_core.rf\[13\][0]
+	bbox = (46.5140, 58.3860) - (46.5420, 58.4140) on Layer MINT1
+violation type: Short
+	srcs: net:_27651_ net:clknet_8_49__leaf_clk
+	bbox = (47.8580, 60.0500) - (47.8860, 60.0780) on Layer MINT1
+violation type: Short
+	srcs: net:_27651_ net:clknet_8_49__leaf_clk
+	bbox = (47.8580, 60.1140) - (47.8860, 60.1420) on Layer MINT1
+violation type: Short
+	srcs: net:_27651_ net:clknet_8_49__leaf_clk
+	bbox = (47.8580, 60.1140) - (47.8860, 60.2700) on Layer MINT1
+violation type: Short
+	srcs: net:_27651_ net:clknet_8_49__leaf_clk
+	bbox = (47.8580, 60.2420) - (47.8860, 60.2700) on Layer MINT1
+violation type: Short
+	srcs: net:_27706_ net:clknet_8_49__leaf_clk
+	bbox = (47.9220, 59.8580) - (47.9500, 59.8860) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.memwb_result[20] net:u_core.rf\[30\][20]
+	bbox = (49.6500, 49.6820) - (49.6780, 49.7100) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.memwb_result[20] net:u_core.rf\[30\][20]
+	bbox = (50.2900, 49.8100) - (50.3180, 49.8380) on Layer MINT1
+violation type: Short
+	srcs: net:_02254_ net:u_core.rf\[17\][12]
+	bbox = (52.5940, 81.7460) - (52.6220, 81.7740) on Layer MINT1
+violation type: Short
+	srcs: net:_25725_ net:_25729_
+	bbox = (52.5940, 100.3060) - (52.6220, 100.3340) on Layer MINT1
+violation type: Short
+	srcs: net:_13008_ net:_24596_
+	bbox = (55.5380, 37.5220) - (55.5660, 37.5500) on Layer MINT1
+violation type: Short
+	srcs: net:_24818_ net:u_core.ifid_instr[15]
+	bbox = (59.8900, 52.3060) - (59.9180, 52.3340) on Layer MINT1
+violation type: Short
+	srcs: net:_13304_ net:u_core.ifid_instr[9]
+	bbox = (61.0920, 63.2500) - (61.1340, 63.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_13304_ net:u_core.ifid_instr[9]
+	bbox = (61.0960, 63.2500) - (61.1340, 63.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_13304_ net:u_core.ifid_instr[9]
+	bbox = (61.1060, 63.2400) - (61.1340, 63.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_13304_ net:u_core.ifid_instr[9]
+	bbox = (61.1060, 63.2500) - (61.1340, 63.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_26130_ net:_26131_
+	bbox = (61.1700, 51.6660) - (61.1980, 51.6940) on Layer MINT1
+violation type: Short
+	srcs: net:_24795_ net:u_core.ifid_instr[9]
+	bbox = (61.1700, 63.1860) - (61.1980, 63.2140) on Layer MINT1
+violation type: Short
+	srcs: net:_13303_ net:u_core.ifid_instr[22]
+	bbox = (61.2880, 63.4420) - (61.3360, 63.4700) on Layer MINT1
+violation type: Short
+	srcs: net:_13303_ net:u_core.ifid_instr[22]
+	bbox = (61.2980, 63.4420) - (61.3260, 63.4700) on Layer MINT1
+violation type: Short
+	srcs: net:_11146_ net:_26159_
+	bbox = (61.8100, 54.3540) - (61.8380, 54.3820) on Layer MINT1
+violation type: Short
+	srcs: net:_11146_ net:_26159_
+	bbox = (61.8100, 54.3540) - (61.8380, 54.4460) on Layer MINT1
+violation type: Short
+	srcs: net:_11146_ net:_26159_
+	bbox = (61.8100, 54.4180) - (61.8380, 54.4460) on Layer MINT1
+violation type: Short
+	srcs: net:_11146_ net:u_core.ifid_instr[19]
+	bbox = (62.1940, 54.0980) - (62.2220, 54.1260) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[18] net:u_core.ifid_instr[19]
+	bbox = (62.4500, 54.0980) - (62.4780, 54.1260) on Layer MINT1
+violation type: Short
+	srcs: net:_16251_ net:_26063_
+	bbox = (63.0120, 138.6420) - (63.1180, 138.6700) on Layer MINT1
+violation type: Short
+	srcs: net:_16251_ net:_26063_
+	bbox = (63.0900, 138.6420) - (63.1180, 138.6700) on Layer MINT1
+violation type: Short
+	srcs: net:_11124_ net:_26137_
+	bbox = (63.6020, 51.6660) - (63.6300, 51.6940) on Layer MINT1
+violation type: Short
+	srcs: net:_02431_ net:u_core.memwb_result[0]
+	bbox = (64.3700, 48.8500) - (64.3980, 48.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_02431_ net:u_core.memwb_result[0]
+	bbox = (64.3700, 48.8500) - (64.5260, 48.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_02431_ net:u_core.memwb_result[0]
+	bbox = (64.4980, 48.8500) - (64.5260, 48.8780) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[20] net:u_core.ifid_instr[7]
+	bbox = (66.3540, 132.6900) - (66.3820, 132.7180) on Layer MINT1
+violation type: Short
+	srcs: net:_10598_ net:_25821_
+	bbox = (66.4820, 137.2340) - (66.5100, 137.2620) on Layer MINT1
+violation type: Short
+	srcs: net:_25752_ net:_25786_
+	bbox = (66.5460, 116.6900) - (66.5740, 116.7180) on Layer MINT1
+violation type: Short
+	srcs: net:_24582_ net:u_core.exmem_is_load
+	bbox = (66.6100, 136.9140) - (66.6380, 136.9420) on Layer MINT1
+violation type: Short
+	srcs: net:_17361_ net:u_core.idex_is_lui
+	bbox = (67.2360, 147.7300) - (67.2920, 147.7580) on Layer MINT1
+violation type: Short
+	srcs: net:_17361_ net:u_core.idex_is_lui
+	bbox = (67.2500, 147.7300) - (67.2780, 147.7580) on Layer MINT1
+violation type: Short
+	srcs: net:_16267_ net:_26014_
+	bbox = (67.8260, 82.7060) - (67.8540, 82.7340) on Layer MINT1
+violation type: Short
+	srcs: net:_17361_ net:u_core.idex_is_auipc
+	bbox = (67.8260, 147.7300) - (67.8540, 147.7580) on Layer MINT1
+violation type: Short
+	srcs: net:_17361_ net:u_core.idex_is_auipc
+	bbox = (67.8260, 147.7300) - (67.8540, 147.8220) on Layer MINT1
+violation type: Short
+	srcs: net:_17361_ net:u_core.idex_is_auipc
+	bbox = (67.8260, 147.7940) - (67.8540, 147.8220) on Layer MINT1
+violation type: Short
+	srcs: net:_16468_ net:_25975_
+	bbox = (68.5300, 83.0260) - (68.5580, 83.0540) on Layer MINT1
+violation type: Short
+	srcs: net:_16267_ net:_25975_
+	bbox = (68.7220, 82.8980) - (68.7500, 82.9260) on Layer MINT1
+violation type: Short
+	srcs: net:_16267_ net:_25985_
+	bbox = (68.7220, 83.2820) - (68.7500, 83.3100) on Layer MINT1
+violation type: Short
+	srcs: net:_16267_ net:_16468_
+	bbox = (68.8500, 83.0260) - (68.8780, 83.0540) on Layer MINT1
+violation type: Short
+	srcs: net:_25975_ net:_25980_
+	bbox = (68.9780, 82.8340) - (69.0060, 82.8620) on Layer MINT1
+violation type: Short
+	srcs: net:_26069_ net:_26072_
+	bbox = (69.4900, 126.2900) - (69.5180, 126.3180) on Layer MINT1
+violation type: Short
+	srcs: net:_16467_ net:_16468_
+	bbox = (70.8340, 82.6420) - (70.8620, 82.6700) on Layer MINT1
+violation type: Short
+	srcs: net:_26090_ net:u_core.ifid_instr[4]
+	bbox = (71.3460, 127.0580) - (71.3740, 127.0860) on Layer MINT1
+violation type: Short
+	srcs: net:_16468_ net:_16475_
+	bbox = (71.5380, 82.7060) - (71.5660, 82.7340) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.ifid_instr[4] net:clknet_8_105__leaf_clk
+	bbox = (71.7300, 127.6980) - (71.7580, 127.7260) on Layer MINT1
+violation type: Short
+	srcs: net:_25829_ net:_25959_
+	bbox = (72.3060, 114.1940) - (72.3340, 114.2220) on Layer MINT1
+violation type: Short
+	srcs: net:_25937_ net:_25959_
+	bbox = (72.4880, 114.0660) - (72.5260, 114.0940) on Layer MINT1
+violation type: Short
+	srcs: net:_25937_ net:_25959_
+	bbox = (72.4980, 114.0560) - (72.5260, 114.0940) on Layer MINT1
+violation type: Short
+	srcs: net:_25937_ net:_25959_
+	bbox = (72.4980, 114.0660) - (72.5260, 114.0940) on Layer MINT1
+violation type: Short
+	srcs: net:_16474_ net:_26001_
+	bbox = (73.0740, 82.5780) - (73.1020, 82.6060) on Layer MINT1
+violation type: Short
+	srcs: net:_16474_ net:_26001_
+	bbox = (73.0740, 82.5780) - (73.2300, 82.6060) on Layer MINT1
+violation type: Short
+	srcs: net:_16474_ net:_26001_
+	bbox = (73.2020, 82.5780) - (73.2300, 82.6060) on Layer MINT1
+violation type: Short
+	srcs: net:_16470_ net:_26001_
+	bbox = (73.5860, 83.1440) - (73.6140, 83.1920) on Layer MINT1
+violation type: Short
+	srcs: net:_16470_ net:_26001_
+	bbox = (73.5860, 83.1540) - (73.6140, 83.1820) on Layer MINT1
+violation type: Short
+	srcs: net:_16470_ net:_16473_
+	bbox = (73.9060, 82.9620) - (73.9340, 82.9900) on Layer MINT1
+violation type: Short
+	srcs: net:_15955_ net:u_core.idex_is_lui
+	bbox = (78.7700, 139.5920) - (78.7980, 139.6400) on Layer MINT1
+violation type: Short
+	srcs: net:_15955_ net:u_core.idex_is_lui
+	bbox = (78.7700, 139.6020) - (78.7980, 139.6300) on Layer MINT1
+violation type: Short
+	srcs: net:_22396_ net:_22427_
+	bbox = (78.9620, 81.2340) - (78.9900, 81.2620) on Layer MINT1
+violation type: Short
+	srcs: net:_22359_ net:_24724_
+	bbox = (79.0900, 82.0020) - (79.1180, 82.0300) on Layer MINT1
+violation type: Short
+	srcs: net:_17032_ net:_25976_
+	bbox = (79.2820, 93.2020) - (79.3100, 93.2300) on Layer MINT1
+violation type: Short
+	srcs: net:_06879_ net:u_core.idex_pc[1]
+	bbox = (79.3460, 140.3700) - (79.3740, 140.3980) on Layer MINT1
+violation type: Short
+	srcs: net:_22359_ net:_24724_
+	bbox = (79.5380, 82.0020) - (79.5660, 82.0300) on Layer MINT1
+violation type: Short
+	srcs: net:_22359_ net:_22435_
+	bbox = (79.5380, 82.1300) - (79.5660, 82.1580) on Layer MINT1
+violation type: Short
+	srcs: net:_22421_ net:u_core.exmem_alu[1]
+	bbox = (81.9060, 80.0820) - (81.9340, 80.1100) on Layer MINT1
+violation type: Short
+	srcs: net:_22421_ net:u_core.exmem_alu[1]
+	bbox = (81.9060, 80.0820) - (81.9340, 80.1200) on Layer MINT1
+violation type: Short
+	srcs: net:_22421_ net:u_core.exmem_alu[1]
+	bbox = (81.9060, 80.0820) - (81.9440, 80.1100) on Layer MINT1
+violation type: Short
+	srcs: net:_22421_ net:u_core.exmem_alu[1]
+	bbox = (81.9060, 80.0820) - (81.9480, 80.1100) on Layer MINT1
+violation type: Short
+	srcs: net:_22419_ net:_22420_
+	bbox = (81.9700, 80.4020) - (81.9980, 80.4300) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_rdata[22] net:dmem_rdata[27]
+	bbox = (82.0340, 79.8260) - (82.0620, 79.8540) on Layer MINT1
+violation type: Short
+	srcs: net:_22335_ net:_22426_
+	bbox = (83.4420, 81.3620) - (83.4700, 81.3900) on Layer MINT1
+violation type: Short
+	srcs: net:_22435_ net:_25968_
+	bbox = (84.8500, 82.8980) - (84.8780, 82.9260) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.pc[23] net:u_core.pc[27]
+	bbox = (85.4160, 174.8660) - (85.4640, 174.8940) on Layer MINT1
+violation type: Short
+	srcs: net:u_core.pc[23] net:u_core.pc[27]
+	bbox = (85.4260, 174.8660) - (85.4540, 174.8940) on Layer MINT1
+violation type: Short
+	srcs: net:_17980_ net:_26004_
+	bbox = (87.7940, 100.7540) - (87.8220, 100.7820) on Layer MINT1
+violation type: Short
+	srcs: net:_17980_ net:_26004_
+	bbox = (87.7940, 100.7540) - (87.8220, 100.8460) on Layer MINT1
+violation type: Short
+	srcs: net:_17980_ net:_26004_
+	bbox = (87.7940, 100.8180) - (87.8220, 100.8460) on Layer MINT1
+violation type: Short
+	srcs: net:_22391_ net:_22401_
+	bbox = (87.9220, 81.5540) - (87.9500, 81.5820) on Layer MINT1
+violation type: Short
+	srcs: net:_15631_ net:_25839_
+	bbox = (90.8020, 133.5220) - (90.8300, 133.5500) on Layer MINT1
+violation type: Short
+	srcs: net:_22391_ net:imem_rdata[15]
+	bbox = (92.1460, 87.3140) - (92.1740, 87.3420) on Layer MINT1
+violation type: Short
+	srcs: net:_22572_ net:_24828_
+	bbox = (92.2740, 166.0980) - (92.3020, 166.1260) on Layer MINT1
+violation type: Short
+	srcs: net:npu_c_we net:u_core.pc[27]
+	bbox = (92.3380, 174.9940) - (92.3660, 175.0220) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.a_ptr[5] net:u_npu.b_ptr[29]
+	bbox = (92.5300, 175.2500) - (92.5580, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_22571_ net:_22572_
+	bbox = (92.9140, 166.6740) - (92.9420, 166.7020) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.a_ptr[25] net:u_npu.a_ptr[6]
+	bbox = (93.4260, 174.2260) - (93.4540, 174.2540) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.a_ptr[6] net:u_npu.b_ptr[10]
+	bbox = (93.4260, 174.2900) - (93.4540, 174.3180) on Layer MINT1
+violation type: Short
+	srcs: net:npu_c_we net:u_core.pc[27]
+	bbox = (94.6420, 174.8660) - (94.6700, 174.8940) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[24] net:u_npu.b_ptr[6]
+	bbox = (94.7700, 174.4820) - (94.7980, 174.5100) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[0] net:u_npu.b_ptr[6]
+	bbox = (94.7700, 174.5460) - (94.7980, 174.5740) on Layer MINT1
+violation type: Short
+	srcs: net:_24225_ net:_24663_
+	bbox = (95.3460, 57.1060) - (95.3740, 57.1340) on Layer MINT1
+violation type: Short
+	srcs: net:_25746_ net:u_core.ifid_instr[29]
+	bbox = (95.6020, 115.9860) - (95.6300, 116.0140) on Layer MINT1
+violation type: Short
+	srcs: net:_10078_ net:_24724_
+	bbox = (97.9560, 166.0980) - (98.0120, 166.1260) on Layer MINT1
+violation type: Short
+	srcs: net:_10078_ net:_24724_
+	bbox = (97.9700, 166.0980) - (97.9980, 166.1260) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[0] net:u_npu.b_ptr[24]
+	bbox = (98.3540, 174.6100) - (98.3820, 174.6380) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[0] net:u_npu.b_ptr[24]
+	bbox = (98.7380, 174.6100) - (98.7660, 174.6380) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (98.8560, 175.2500) - (98.8940, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (98.8660, 175.2400) - (98.8940, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (98.8660, 175.2500) - (98.8940, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (99.0580, 175.2500) - (99.0860, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (99.0580, 175.2500) - (99.1500, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (99.1220, 175.2500) - (99.1500, 175.2780) on Layer MINT1
+violation type: Short
+	srcs: net:_16689_ net:_25843_
+	bbox = (99.4420, 148.2420) - (99.4700, 148.2700) on Layer MINT1
+violation type: Short
+	srcs: net:_15635_ net:_25837_
+	bbox = (101.6080, 139.1760) - (101.6560, 139.1820) on Layer MINT1
+violation type: Short
+	srcs: net:_15635_ net:_25837_
+	bbox = (101.6180, 139.1760) - (101.6460, 139.1820) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (101.8100, 174.0340) - (101.8380, 174.0620) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[12]
+	bbox = (101.8100, 174.0980) - (101.8380, 174.1260) on Layer MINT1
+violation type: Short
+	srcs: net:_15515_ net:_15660_
+	bbox = (103.4100, 130.1940) - (103.4380, 130.2220) on Layer MINT1
+violation type: Short
+	srcs: net:_20396_ net:_20397_
+	bbox = (104.3560, 130.0660) - (104.4120, 130.0940) on Layer MINT1
+violation type: Short
+	srcs: net:_20396_ net:_20397_
+	bbox = (104.3700, 130.0660) - (104.3980, 130.0940) on Layer MINT1
+violation type: Short
+	srcs: net:_15515_ net:_20397_
+	bbox = (104.3700, 130.1300) - (104.3980, 130.1580) on Layer MINT1
+violation type: Short
+	srcs: net:_15627_ net:_15631_
+	bbox = (107.6980, 154.7060) - (107.7260, 154.7340) on Layer MINT1
+violation type: Short
+	srcs: net:_15618_ net:_16668_
+	bbox = (114.2260, 137.8740) - (114.2540, 137.9020) on Layer MINT1
+violation type: Short
+	srcs: net:_10386_ net:_22897_
+	bbox = (119.0260, 62.6640) - (119.0540, 62.7120) on Layer MINT1
+violation type: Short
+	srcs: net:_10386_ net:_22897_
+	bbox = (119.0260, 62.6740) - (119.0540, 62.7020) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[2] net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (120.4980, 84.3060) - (120.5260, 84.3340) on Layer MINT1
+violation type: Short
+	srcs: net:_18689_ net:_18690_
+	bbox = (123.0580, 124.0500) - (123.0860, 124.0780) on Layer MINT1
+violation type: Short
+	srcs: net:_28722_ net:_28770_
+	bbox = (124.0180, 85.1380) - (124.0460, 85.1660) on Layer MINT1
+violation type: Short
+	srcs: net:_02820_ net:imem_rdata[29]
+	bbox = (126.7060, 89.0420) - (126.7340, 89.0700) on Layer MINT1
+violation type: Short
+	srcs: net:_24846_ net:u_npu.a3_d3[5]
+	bbox = (130.0340, 85.7140) - (130.0620, 85.7420) on Layer MINT1
+violation type: Short
+	srcs: net:_24684_ net:u_npu.a3_d3[5]
+	bbox = (130.2260, 85.5860) - (130.2540, 85.6140) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[7] net:u_npu.a3_d3[5]
+	bbox = (130.4820, 85.5220) - (130.5100, 85.5500) on Layer MINT1
+violation type: Short
+	srcs: net:_24684_ net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[7]
+	bbox = (130.4820, 85.5860) - (130.5100, 85.6140) on Layer MINT1
+violation type: Short
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[6] net:u_npu.a3_d3[5]
+	bbox = (130.7380, 85.5220) - (130.7660, 85.5500) on Layer MINT1
+violation type: Short
+	srcs: net:_24684_ net:_24846_
+	bbox = (131.1220, 85.7140) - (131.1500, 85.7420) on Layer MINT1
+violation type: Short
+	srcs: net:_24683_ net:_24846_
+	bbox = (131.1860, 85.5860) - (131.2140, 85.6140) on Layer MINT1
+violation type: Short
+	srcs: net:_24683_ net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[6]
+	bbox = (131.5060, 85.1380) - (131.5340, 85.1660) on Layer MINT1
+violation type: Short
+	srcs: net:_24683_ net:_24845_
+	bbox = (131.6240, 85.4580) - (131.6720, 85.4640) on Layer MINT1
+violation type: Short
+	srcs: net:_24683_ net:_24845_
+	bbox = (131.6340, 85.4580) - (131.6620, 85.4640) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_wdata[27] net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[7]
+	bbox = (131.9540, 84.5620) - (131.9820, 84.5900) on Layer MINT1
+violation type: Short
+	srcs: net:_24845_ net:_24846_
+	bbox = (131.9540, 85.7780) - (131.9820, 85.8060) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_wdata[27] net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[7]
+	bbox = (132.4660, 84.4980) - (132.4940, 84.5260) on Layer MINT1
+violation type: Short
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5160, 124.8500) - (132.5580, 124.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5300, 124.8180) - (132.5580, 124.8460) on Layer MINT1
+violation type: Short
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5300, 124.8180) - (132.5580, 124.8780) on Layer MINT1
+violation type: Short
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5300, 124.8500) - (132.5580, 124.8780) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[27] net:imem_rdata[28]
+	bbox = (133.5540, 88.2100) - (133.5820, 88.2380) on Layer MINT1
+violation type: Short
+	srcs: net:_01304_ net:imem_rdata[21]
+	bbox = (134.4500, 86.7380) - (134.4780, 86.7660) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[3] net:imem_rdata[5]
+	bbox = (134.8980, 89.1060) - (134.9260, 89.1340) on Layer MINT1
+violation type: Short
+	srcs: net:_01270_ net:imem_rdata[25]
+	bbox = (147.1220, 87.6340) - (147.1500, 87.6620) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[23] net:imem_rdata[24]
+	bbox = (147.1220, 88.2100) - (147.1500, 88.2380) on Layer MINT1
+violation type: Short
+	srcs: net:_01302_ net:_01304_
+	bbox = (147.5060, 86.8660) - (147.5340, 86.8940) on Layer MINT1
+violation type: Short
+	srcs: net:_25038_ net:imem_rdata[17]
+	bbox = (147.9540, 86.5460) - (147.9820, 86.5740) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_wstrb[3] net:imem_rdata[12]
+	bbox = (152.3060, 86.1620) - (152.3340, 86.1900) on Layer MINT1
+violation type: Short
+	srcs: net:npu_b_rdata[0] net:u_npu.fetch
+	bbox = (152.4340, 90.8980) - (152.4620, 90.9260) on Layer MINT1
+violation type: Short
+	srcs: net:_09299_ net:imem_rdata[14]
+	bbox = (152.6260, 85.8420) - (152.6540, 85.8700) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[29] net:imem_rdata[4]
+	bbox = (152.6260, 89.0960) - (152.6540, 89.1340) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[29] net:imem_rdata[4]
+	bbox = (152.6260, 89.1060) - (152.6540, 89.1340) on Layer MINT1
+violation type: Short
+	srcs: net:imem_rdata[29] net:imem_rdata[4]
+	bbox = (152.6260, 89.1060) - (152.6640, 89.1340) on Layer MINT1
+violation type: Short
+	srcs: net:_01302_ net:_01304_
+	bbox = (153.7140, 86.8660) - (153.7420, 86.8940) on Layer MINT1
+violation type: Short
+	srcs: net:_01272_ net:imem_rdata[14]
+	bbox = (153.8420, 86.0340) - (153.8700, 86.0620) on Layer MINT1
+violation type: Short
+	srcs: net:_08228_ net:u_npu.b2_d2[4]
+	bbox = (157.6180, 51.1540) - (157.6460, 51.1820) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (164.4020, 85.0740) - (164.4300, 85.1020) on Layer MINT1
+violation type: Short
+	srcs: net:_01302_ net:imem_rdata[20]
+	bbox = (166.0560, 86.9300) - (166.1040, 86.9580) on Layer MINT1
+violation type: Short
+	srcs: net:_01302_ net:imem_rdata[20]
+	bbox = (166.0660, 86.9300) - (166.0940, 86.9580) on Layer MINT1
+violation type: Short
+	srcs: net:npu_c_addr[4] net:npu_c_addr[8]
+	bbox = (166.0660, 101.4580) - (166.0940, 101.4860) on Layer MINT1
+violation type: Short
+	srcs: net:dmem_wdata[10] net:dmem_wdata[11]
+	bbox = (166.8980, 82.1300) - (166.9260, 82.1580) on Layer MINT1
+violation type: Short
+	srcs: net:_08730_ net:_08735_
+	bbox = (168.3700, 78.4180) - (168.3980, 78.4460) on Layer MINT1
+violation type: Short
+	srcs: net:_13140_ net:_15081_
+	bbox = (20.5300, 43.8580) - (20.5580, 43.8860) on Layer MINT2
+violation type: Short
+	srcs: net:_13536_ net:u_core.rf\[10\][11]
+	bbox = (25.3300, 93.5860) - (25.3580, 93.6140) on Layer MINT2
+violation type: Short
+	srcs: net:_14463_ net:u_core.rf\[25\][27]
+	bbox = (31.8480, 59.5060) - (31.8860, 59.5120) on Layer MINT2
+violation type: Short
+	srcs: net:_14463_ net:u_core.rf\[25\][27]
+	bbox = (31.8580, 59.5060) - (31.8860, 59.5120) on Layer MINT2
+violation type: Short
+	srcs: net:_24592_ net:_25703_
+	bbox = (38.0660, 71.2500) - (38.0940, 71.2780) on Layer MINT2
+violation type: Short
+	srcs: net:_11441_ net:u_core.memwb_result[28]
+	bbox = (38.7060, 71.9860) - (38.7340, 72.0140) on Layer MINT2
+violation type: Short
+	srcs: net:_11441_ net:u_core.memwb_result[28]
+	bbox = (38.7060, 71.9860) - (38.7340, 72.1100) on Layer MINT2
+violation type: Short
+	srcs: net:_11441_ net:u_core.memwb_result[28]
+	bbox = (38.7060, 72.0820) - (38.7340, 72.1100) on Layer MINT2
+violation type: Short
+	srcs: net:_13245_ net:_24593_
+	bbox = (39.5280, 59.4740) - (39.5660, 59.5020) on Layer MINT2
+violation type: Short
+	srcs: net:_24587_ net:_24593_
+	bbox = (39.5380, 59.2820) - (39.5660, 59.3100) on Layer MINT2
+violation type: Short
+	srcs: net:_13245_ net:_24593_
+	bbox = (39.5380, 59.4740) - (39.5660, 59.5440) on Layer MINT2
+violation type: Short
+	srcs: net:u_core.ifid_instr[17] net:u_core.rf\[21\][12]
+	bbox = (52.0820, 81.2340) - (52.1100, 81.2620) on Layer MINT2
+violation type: Short
+	srcs: net:u_core.ifid_instr[10] net:u_core.ifid_instr[11]
+	bbox = (62.8340, 51.8260) - (62.8620, 51.8540) on Layer MINT2
+violation type: Short
+	srcs: net:_15046_ net:_15080_
+	bbox = (64.1140, 56.4660) - (64.1420, 56.4940) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.2580, 132.4020) - (70.2860, 132.4300) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.2580, 132.4020) - (70.3500, 132.4080) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.2580, 132.4020) - (70.3500, 132.4300) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.3120, 132.4020) - (70.3500, 132.4080) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.3120, 132.4020) - (70.3500, 132.4300) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.3220, 132.4020) - (70.3500, 132.4080) on Layer MINT2
+violation type: Short
+	srcs: net:_25826_ net:u_core.exmem_alu[7]
+	bbox = (70.3220, 132.4020) - (70.3500, 132.4300) on Layer MINT2
+violation type: Short
+	srcs: net:_19232_ net:_25826_
+	bbox = (70.3860, 124.9460) - (70.4140, 124.9740) on Layer MINT2
+violation type: Short
+	srcs: net:_25829_ net:_25952_
+	bbox = (71.7300, 114.5780) - (71.7580, 114.6060) on Layer MINT2
+violation type: Short
+	srcs: net:_16473_ net:_26001_
+	bbox = (73.2660, 82.7060) - (73.2940, 82.7340) on Layer MINT2
+violation type: Short
+	srcs: net:_26001_ net:npu_c_wdata[25]
+	bbox = (87.5380, 98.7700) - (87.5660, 98.7980) on Layer MINT2
+violation type: Short
+	srcs: net:_25569_ net:_26002_
+	bbox = (97.5860, 107.5380) - (97.6140, 107.5660) on Layer MINT2
+violation type: Short
+	srcs: net:_15597_ net:_20741_
+	bbox = (101.8740, 139.1860) - (101.9020, 139.2140) on Layer MINT2
+violation type: Short
+	srcs: net:_15597_ net:_20741_
+	bbox = (101.8740, 139.1860) - (101.9020, 139.2240) on Layer MINT2
+violation type: Short
+	srcs: net:_15597_ net:_20741_
+	bbox = (101.8740, 139.1860) - (101.9120, 139.2140) on Layer MINT2
+violation type: Short
+	srcs: net:npu_c_we net:u_npu.b_ptr[4]
+	bbox = (107.6980, 174.8660) - (107.7260, 174.8940) on Layer MINT2
+violation type: Short
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3140, 87.2500) - (115.3420, 87.2780) on Layer MINT2
+violation type: Short
+	srcs: net:_24845_ net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (131.6340, 85.4160) - (131.6620, 85.4540) on Layer MINT2
+violation type: Short
+	srcs: net:_24845_ net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (131.6340, 85.4260) - (131.6620, 85.4540) on Layer MINT2
+violation type: Short
+	srcs: net:_24845_ net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (131.6340, 85.4260) - (131.6720, 85.4540) on Layer MINT2
+violation type: Short
+	srcs: net:_09241_ net:_09270_
+	bbox = (152.7540, 85.6500) - (152.7820, 85.6780) on Layer MINT2
+violation type: Short
+	srcs: net:_01238_ net:clknet_8_190__leaf_clk
+	bbox = (171.1860, 78.6100) - (171.2140, 78.6380) on Layer MINT2
+violation type: Short
+	srcs: net:_12012_ net:u_core.ifid_instr[17]
+	bbox = (21.3620, 157.2020) - (21.3900, 157.2300) on Layer MINT3
+violation type: Short
+	srcs: net:_25994_ net:u_core.ifid_instr[22]
+	bbox = (38.6320, 71.9760) - (38.6800, 71.9820) on Layer MINT3
+violation type: Short
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7280, 175.3280) - (98.7760, 175.3420) on Layer MINT3
+violation type: Short
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7280, 175.3280) - (98.7760, 175.3520) on Layer MINT3
+violation type: Short
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7380, 175.3280) - (98.7660, 175.3420) on Layer MINT3
+violation type: Short
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7380, 175.3280) - (98.7660, 175.3520) on Layer MINT3
+violation type: Short
+	srcs: net:_15597_ net:_15635_
+	bbox = (101.8640, 139.1760) - (101.9120, 139.1820) on Layer MINT3
+violation type: Short
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.9380, 82.3220) - (125.9660, 82.3500) on Layer MINT3
+violation type: Short
+	srcs: net:dmem_wdata[8] net:dmem_wstrb[2]
+	bbox = (167.0260, 85.1280) - (167.0540, 85.1760) on Layer MINT3
+violation type: Short
+	srcs: net:dmem_wdata[8] net:dmem_wstrb[2]
+	bbox = (167.0260, 85.1380) - (167.0540, 85.1660) on Layer MINT3
+violation type: Short
+	srcs: net:_01233_ net:_01240_
+	bbox = (171.3140, 79.6340) - (171.3420, 79.6620) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_24599_ net:u_core.rf\[15\][19]
+	bbox = (4.0600, 145.4260) - (4.0820, 145.4540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (4.1880, 145.4640) - (4.2000, 145.4900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14490_ net:_14495_
+	bbox = (4.6220, 37.3300) - (4.6440, 37.3580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14490_ net:_14495_
+	bbox = (4.6360, 37.3300) - (4.6440, 37.3580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14490_ net:_14495_
+	bbox = (4.6360, 37.3300) - (4.6580, 37.3580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27203_ net:u_core.rf\[2\][19]
+	bbox = (4.7600, 139.4000) - (4.7860, 139.4480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27203_ net:u_core.rf\[2\][19]
+	bbox = (4.7640, 139.4100) - (4.7860, 139.4380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[8]
+	bbox = (5.7360, 37.4960) - (5.7840, 37.5120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[8]
+	bbox = (5.7460, 37.4220) - (5.7840, 37.4480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12211_ net:u_core.ifid_instr[8]
+	bbox = (6.1720, 145.3900) - (6.1840, 145.4160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24803_ net:u_core.ifid_instr[17]
+	bbox = (6.9260, 139.3460) - (6.9480, 139.3740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12186_ net:_24589_
+	bbox = (6.9900, 135.6340) - (7.0120, 135.6620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12186_ net:_24589_
+	bbox = (6.9900, 135.6340) - (7.0160, 135.6720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12186_ net:_24589_
+	bbox = (7.0040, 135.6340) - (7.0120, 135.6620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12186_ net:_24589_
+	bbox = (7.0040, 135.6340) - (7.0160, 135.6620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12176_ net:u_core.ifid_instr[17]
+	bbox = (7.0160, 139.2460) - (7.0640, 139.2720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12176_ net:_24803_
+	bbox = (7.0160, 139.3200) - (7.0640, 139.3460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12176_ net:u_core.ifid_instr[17]
+	bbox = (7.0640, 139.2720) - (7.0900, 139.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12176_ net:u_core.ifid_instr[17]
+	bbox = (7.0640, 139.2820) - (7.0900, 139.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12176_ net:u_core.ifid_instr[17]
+	bbox = (7.0680, 139.2820) - (7.0900, 139.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (7.3100, 62.1520) - (7.3360, 62.2000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_ net:_27212_
+	bbox = (7.3740, 135.5060) - (7.3960, 135.5340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27212_
+	bbox = (7.3740, 135.6240) - (7.4000, 135.6620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_ net:_27212_
+	bbox = (7.3880, 135.5060) - (7.3960, 135.5340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (7.6300, 18.9620) - (7.6560, 19.0000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[3\][19]
+	bbox = (7.9120, 139.6300) - (7.9600, 139.6560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26472_ net:u_core.rf\[4\][6]
+	bbox = (8.0280, 112.4660) - (8.0500, 112.4940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[3\][18]
+	bbox = (8.1680, 83.4380) - (8.2160, 83.4640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[3\][18]
+	bbox = (8.2160, 83.4640) - (8.2420, 83.5120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (10.3440, 112.5580) - (10.3820, 112.5840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[17\][10]
+	bbox = (11.1760, 64.7600) - (11.2240, 64.7860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[17\][10]
+	bbox = (11.2240, 64.7220) - (11.2500, 64.7600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[17\][10]
+	bbox = (11.2280, 64.7860) - (11.2500, 64.8140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_29328_
+	bbox = (11.2920, 144.5040) - (11.3040, 144.5300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[20\][28]
+	bbox = (11.6880, 21.0480) - (11.7360, 21.0740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_
+	bbox = (11.8800, 130.2220) - (11.9280, 130.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27808_
+	bbox = (11.9540, 45.6780) - (11.9920, 45.7040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_
+	bbox = (12.2640, 130.6700) - (12.3120, 130.6960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[21\][19]
+	bbox = (12.2740, 140.2800) - (12.3120, 140.3060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15]
+	bbox = (12.4020, 144.1740) - (12.4400, 144.2000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[28]
+	bbox = (14.2960, 40.3280) - (14.3120, 40.3760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[28]
+	bbox = (14.2960, 40.3380) - (14.3120, 40.3660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24774_
+	bbox = (14.6160, 55.8160) - (14.6320, 55.8640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24774_
+	bbox = (14.6160, 55.8260) - (14.6280, 55.8540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24774_
+	bbox = (14.6160, 55.8260) - (14.6320, 55.8540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[27\][29]
+	bbox = (14.6420, 56.4300) - (14.6800, 56.4560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (15.1440, 97.7840) - (15.1820, 97.8100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[29]
+	bbox = (15.5120, 56.5200) - (15.5380, 56.5580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24589_
+	bbox = (16.2700, 105.6720) - (16.2960, 105.7100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[28]
+	bbox = (17.2660, 40.5040) - (17.3040, 40.5300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[18\][19]
+	bbox = (18.0880, 135.0960) - (18.1360, 135.1220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.1360, 109.2940) - (18.1480, 109.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.2940) - (18.2640, 109.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.3040) - (18.2640, 109.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.3040) - (18.2640, 109.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14705_ net:u_core.ifid_instr[17]
+	bbox = (18.2540, 60.5520) - (18.2800, 60.6000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14705_ net:u_core.ifid_instr[17]
+	bbox = (18.2800, 60.6000) - (18.3180, 60.6260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14705_ net:u_core.ifid_instr[17]
+	bbox = (18.2900, 60.6000) - (18.3180, 60.6260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11352_ net:_11355_
+	bbox = (18.4600, 60.3440) - (18.4720, 60.3700) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11351_ net:_11355_
+	bbox = (18.5200, 60.2700) - (18.5320, 60.2960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14813_ net:_24587_
+	bbox = (18.9840, 41.9760) - (19.0320, 42.0020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14739_
+	bbox = (19.2140, 42.6420) - (19.2400, 42.6800) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14739_
+	bbox = (19.2400, 42.6800) - (19.2880, 42.7060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15080_ net:_22685_
+	bbox = (19.2400, 43.8320) - (19.2880, 43.8580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[4\][11]
+	bbox = (19.3680, 79.6720) - (19.4060, 79.6980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11464_ net:u_core.ifid_instr[17]
+	bbox = (19.4960, 106.2220) - (19.5440, 106.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (19.4960, 106.2960) - (19.5340, 106.3220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11464_ net:u_core.ifid_instr[17]
+	bbox = (19.5060, 106.2220) - (19.5340, 106.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14535_ net:u_core.ifid_instr[10]
+	bbox = (20.2000, 44.0140) - (20.2480, 44.0400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13529_ net:_13532_
+	bbox = (20.9560, 94.2000) - (20.9680, 94.2260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13272_
+	bbox = (21.0200, 104.7500) - (21.0320, 104.7760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (21.3520, 158.4460) - (21.4000, 158.4720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_ net:_27068_
+	bbox = (21.4640, 157.1280) - (21.4900, 157.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_ net:_27068_
+	bbox = (21.4680, 157.1380) - (21.4900, 157.1660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[1\][4]
+	bbox = (23.0160, 45.5600) - (23.0540, 45.5860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[1\][4]
+	bbox = (23.0260, 45.5600) - (23.0540, 45.5860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (23.1180, 39.6880) - (23.1440, 39.7360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13163_ net:_13164_
+	bbox = (23.3880, 58.5740) - (23.4100, 58.5780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13166_ net:u_core.ifid_instr[23]
+	bbox = (23.7080, 58.6060) - (23.7200, 58.6320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[22\][11]
+	bbox = (24.1520, 86.2160) - (24.1780, 86.2540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:_24596_
+	bbox = (24.5620, 93.4960) - (24.5900, 93.5220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:_24596_
+	bbox = (24.5620, 93.4960) - (24.6000, 93.5220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15]
+	bbox = (24.9740, 61.1380) - (25.0000, 61.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:_24596_
+	bbox = (25.0640, 93.4960) - (25.1120, 93.5220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:_24596_
+	bbox = (25.1120, 93.4580) - (25.1380, 93.4860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:_24596_
+	bbox = (25.1120, 93.4580) - (25.1380, 93.4960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13809_ net:u_core.ifid_instr[7]
+	bbox = (25.1120, 153.0960) - (25.1380, 153.1340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13809_ net:u_core.ifid_instr[7]
+	bbox = (25.1120, 153.1060) - (25.1240, 153.1340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13809_ net:u_core.ifid_instr[7]
+	bbox = (25.1120, 153.1060) - (25.1380, 153.1340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13536_ net:u_core.ifid_instr[22]
+	bbox = (25.1760, 93.9980) - (25.1880, 94.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (25.1920, 127.2240) - (25.2400, 127.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (25.2400, 127.1500) - (25.2520, 127.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (25.2400, 127.1760) - (25.2660, 127.2240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[20]
+	bbox = (25.2560, 152.7500) - (25.3040, 152.7760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_ net:u_core.rf\[10\][11]
+	bbox = (25.3200, 93.4320) - (25.3580, 93.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_ net:u_core.rf\[10\][11]
+	bbox = (25.3300, 93.4320) - (25.3580, 93.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13809_ net:_24787_
+	bbox = (25.4580, 152.6220) - (25.6140, 152.6260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13810_ net:u_core.ifid_instr[20]
+	bbox = (25.4860, 153.0420) - (25.5080, 153.0700) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26583_ net:u_core.rf\[7\][8]
+	bbox = (25.4960, 133.3040) - (25.5080, 133.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13810_ net:u_core.ifid_instr[22]
+	bbox = (25.5760, 153.0700) - (25.6240, 153.0960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13810_ net:_24787_
+	bbox = (25.8060, 153.2980) - (25.8280, 153.3260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13818_ net:_24594_
+	bbox = (25.8200, 150.1620) - (25.8280, 150.1900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13818_ net:_24594_
+	bbox = (25.8200, 150.1620) - (25.8420, 150.1900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.rf\[10\][11]
+	bbox = (25.8320, 93.4320) - (25.8800, 93.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13810_ net:_27052_
+	bbox = (25.8700, 153.2340) - (25.8920, 153.2620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (26.3440, 107.0640) - (26.3920, 107.0900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (26.6000, 110.2540) - (26.6380, 110.2800) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (26.8660, 153.3260) - (26.9040, 153.3520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17] net:u_core.rf\[2\][25]
+	bbox = (27.1000, 73.2980) - (27.1220, 73.3260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[30\][24]
+	bbox = (27.8800, 155.6400) - (27.9280, 155.6660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[30\][24]
+	bbox = (27.8900, 155.6400) - (27.9180, 155.6660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (27.9440, 157.9340) - (27.9820, 157.9600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[26\][24] net:u_core.rf\[27\][24]
+	bbox = (28.4300, 155.4640) - (28.4560, 155.5120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27508_ net:u_core.rf\[30\][24]
+	bbox = (28.4440, 155.7940) - (28.4660, 155.8220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[26\][24] net:u_core.rf\[27\][24]
+	bbox = (28.4560, 155.5120) - (28.5040, 155.5380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[20]
+	bbox = (29.0800, 34.8340) - (29.1060, 34.8720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26883_ net:_26884_
+	bbox = (29.2760, 34.8620) - (29.2880, 34.8880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_12452_ net:_12453_
+	bbox = (29.6720, 155.5020) - (29.7200, 155.5280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (30.4240, 110.0980) - (30.4500, 110.1360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11553_ net:u_core.ifid_instr[15]
+	bbox = (30.5040, 128.6220) - (30.5520, 128.6480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (30.5520, 85.7680) - (30.5780, 85.8060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26618_ net:_26620_
+	bbox = (30.5560, 123.1920) - (30.5680, 123.2180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26618_ net:_26620_
+	bbox = (30.5560, 123.2180) - (30.5780, 123.2460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (30.6960, 72.6220) - (30.7440, 72.6480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26617_ net:u_core.rf\[25\][8]
+	bbox = (30.7980, 123.1540) - (30.8200, 123.1820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_ net:u_core.ifid_instr[7]
+	bbox = (30.8240, 123.3740) - (30.8720, 123.4000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_08624_
+	bbox = (30.8340, 149.1660) - (30.8720, 149.1920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[23\][24]
+	bbox = (30.8880, 154.6160) - (30.9360, 154.6420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26586_ net:u_core.rf\[10\][8]
+	bbox = (31.0160, 132.2060) - (31.0640, 132.2320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26617_ net:u_core.ifid_instr[9]
+	bbox = (31.3100, 123.2820) - (31.3320, 123.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26617_ net:u_core.ifid_instr[9]
+	bbox = (31.3100, 123.2820) - (31.3360, 123.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26617_ net:u_core.ifid_instr[9]
+	bbox = (31.3100, 123.2820) - (31.3360, 123.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_27582_ net:u_core.rf\[5\][25]
+	bbox = (31.3740, 72.9360) - (31.4000, 72.9420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[25\][27]
+	bbox = (31.6560, 59.3840) - (31.6940, 59.4100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[21\][3]
+	bbox = (31.7840, 100.2160) - (31.8320, 100.2420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14945_ net:_24591_
+	bbox = (32.5520, 73.6460) - (32.6000, 73.6720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[21]
+	bbox = (32.5900, 130.1200) - (32.6160, 130.1580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24594_
+	bbox = (32.6160, 128.0460) - (32.6540, 128.0720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13367_ net:u_core.ifid_instr[21]
+	bbox = (32.6160, 130.1680) - (32.6640, 130.1940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[24\][27]
+	bbox = (32.7280, 62.0240) - (32.7540, 62.0620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24594_ net:u_core.rf\[15\][8]
+	bbox = (32.7440, 130.2860) - (32.7920, 130.3120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[22\][24]
+	bbox = (32.8720, 149.5500) - (32.9200, 149.5760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26119_
+	bbox = (32.9100, 69.6400) - (32.9360, 69.6780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26119_
+	bbox = (32.9360, 69.6140) - (32.9840, 69.6400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[10\][27]
+	bbox = (33.3040, 48.9140) - (33.3300, 48.9520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01522_
+	bbox = (33.5860, 70.3820) - (33.6240, 70.4080) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_8_31__leaf_clk
+	bbox = (34.2260, 74.9360) - (34.2640, 74.9620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (34.3440, 43.3200) - (34.3820, 43.3460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9440, 57.0800) - (35.9920, 57.0960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9440, 57.0800) - (35.9920, 57.1060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10451_
+	bbox = (35.9440, 77.9980) - (35.9820, 78.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26809_ net:u_core.rf\[12\][12]
+	bbox = (36.4440, 72.4020) - (36.4660, 72.4300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_ net:u_core.rf\[12\][12]
+	bbox = (36.8280, 72.6320) - (36.8400, 72.6580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24594_ net:_26807_
+	bbox = (37.0800, 72.7120) - (37.1060, 72.7600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_ net:_26807_
+	bbox = (37.0840, 72.5940) - (37.1060, 72.6220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11396_ net:_24591_
+	bbox = (37.4160, 41.0160) - (37.4640, 41.0420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11395_ net:_11398_
+	bbox = (37.7100, 41.1060) - (37.7320, 41.1340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11395_ net:_11398_
+	bbox = (37.7200, 41.0800) - (37.7320, 41.1060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14455_ net:_24595_
+	bbox = (37.7200, 55.6880) - (37.7460, 55.7360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14455_ net:_24595_
+	bbox = (37.7240, 55.6980) - (37.7460, 55.7260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11395_ net:_11397_
+	bbox = (37.9920, 41.1340) - (38.0400, 41.1600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25703_
+	bbox = (37.9920, 69.0380) - (38.0400, 69.0640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[12\][5]
+	bbox = (38.1680, 41.2980) - (38.1940, 41.3360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[12\][5]
+	bbox = (38.4140, 41.2340) - (38.4360, 41.2620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_14450_
+	bbox = (38.4140, 55.8160) - (38.4400, 55.8540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[13\][12]
+	bbox = (38.4140, 72.0180) - (38.4400, 72.0460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[7] net:u_core.rf\[13\][12]
+	bbox = (38.4140, 72.0180) - (38.4400, 72.0560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_2_1_0_clk
+	bbox = (38.5680, 151.2240) - (38.6060, 151.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[21]
+	bbox = (38.6960, 143.8540) - (38.7440, 143.8800) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25685_
+	bbox = (39.3360, 78.2000) - (39.3840, 78.2260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25685_
+	bbox = (39.3460, 75.1820) - (39.3840, 75.2080) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22753_
+	bbox = (39.8580, 58.6160) - (39.8960, 58.6420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_06844_ net:_10451_
+	bbox = (40.2800, 128.8400) - (40.3060, 128.8880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_06844_ net:_10451_
+	bbox = (40.2800, 128.8500) - (40.3060, 128.8780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15012_ net:_25596_
+	bbox = (40.2840, 130.8980) - (40.2920, 130.9260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15012_ net:_25596_
+	bbox = (40.2840, 130.8980) - (40.2960, 130.9260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3] net:u_core.memwb_rd[4]
+	bbox = (40.4720, 128.6860) - (40.4980, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[5\][27]
+	bbox = (40.4880, 50.9900) - (40.5360, 51.0160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3] net:u_core.memwb_rd[4]
+	bbox = (40.4980, 128.6860) - (40.5260, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3] net:u_core.memwb_rd[4]
+	bbox = (40.4980, 128.6860) - (40.5900, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3]
+	bbox = (40.5260, 128.7220) - (40.5480, 128.7500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3]
+	bbox = (40.5480, 128.7180) - (40.5900, 128.7220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_rd[3] net:u_core.memwb_rd[4]
+	bbox = (40.5620, 128.6860) - (40.5900, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24825_ net:u_core.memwb_rd[4]
+	bbox = (40.5900, 128.6580) - (40.6120, 128.6860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24825_ net:u_core.memwb_rd[3]
+	bbox = (40.5900, 128.6860) - (40.6120, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24825_
+	bbox = (42.9800, 128.6860) - (43.0220, 128.6900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[7]
+	bbox = (43.4960, 46.5100) - (43.5340, 46.5360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25635_ net:u_core.memwb_result[0]
+	bbox = (45.2120, 51.6660) - (45.2200, 51.6940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25635_ net:u_core.memwb_result[0]
+	bbox = (45.2120, 51.6660) - (45.2340, 51.6940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[0] net:u_core.rf\[11\][0]
+	bbox = (45.2120, 51.9220) - (45.2340, 51.9500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25635_ net:u_core.rf\[11\][0]
+	bbox = (45.2340, 51.8220) - (45.2620, 51.8260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25633_ net:u_core.rf\[11\][0]
+	bbox = (45.2620, 51.8480) - (45.2880, 51.8960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25633_ net:u_core.rf\[11\][0]
+	bbox = (45.2620, 51.8580) - (45.2840, 51.8860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25635_ net:u_core.rf\[11\][0]
+	bbox = (45.2760, 51.6660) - (45.2980, 51.6940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25633_ net:u_core.rf\[11\][0]
+	bbox = (45.2840, 51.8540) - (45.3260, 51.8580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[0]
+	bbox = (45.3520, 55.5440) - (45.4000, 55.5700) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (45.5280, 51.7300) - (45.5540, 51.7680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: inst:_62504_ net:clknet_8_49__leaf_clk
+	bbox = (46.0620, 58.5780) - (46.0660, 58.6060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11087_
+	bbox = (47.0160, 48.0560) - (47.0540, 48.0820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: inst:_62568_ net:clknet_8_49__leaf_clk
+	bbox = (47.5020, 58.5740) - (47.5060, 58.5780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: inst:_62568_ net:clknet_8_49__leaf_clk
+	bbox = (47.5020, 58.5780) - (47.5060, 58.6060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[20]
+	bbox = (47.9120, 48.2480) - (47.9600, 48.2740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (48.0400, 51.7580) - (48.0880, 51.7840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4560, 90.2320) - (50.4680, 90.2580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4560, 90.2320) - (50.4720, 90.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4600, 90.2220) - (50.4720, 90.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[30\][20]
+	bbox = (50.4720, 48.1100) - (50.5100, 48.1360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[30\][20]
+	bbox = (50.4720, 49.8380) - (50.5100, 49.8640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16589_
+	bbox = (50.6640, 89.8380) - (50.7120, 89.8640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16588_ net:_16590_
+	bbox = (51.2400, 90.4240) - (51.2880, 90.4500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16588_ net:_16590_
+	bbox = (51.2500, 90.4240) - (51.2780, 90.4500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16590_
+	bbox = (51.3680, 90.4240) - (51.4060, 90.4500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[19\][20]
+	bbox = (51.8260, 17.7740) - (51.8640, 17.8000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02254_ net:u_core.ifid_instr[17]
+	bbox = (52.3920, 81.7740) - (52.4400, 81.8000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15] net:u_core.rf\[17\][12]
+	bbox = (52.5680, 81.8640) - (52.5940, 81.9120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15] net:u_core.rf\[17\][12]
+	bbox = (52.5720, 81.8740) - (52.5940, 81.9020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25720_
+	bbox = (52.7120, 100.3980) - (52.7600, 100.4240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25733_
+	bbox = (52.7600, 100.0500) - (52.7860, 100.0880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02254_ net:_12906_
+	bbox = (52.7760, 81.7740) - (52.8240, 81.8000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[23]
+	bbox = (52.7860, 80.5040) - (52.8240, 80.5300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25785_ net:u_core.rf\[21\][12]
+	bbox = (52.8400, 83.0000) - (52.8880, 83.0260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25765_
+	bbox = (52.9420, 104.0720) - (52.9680, 104.1100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3580) - (53.4120, 53.3840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3680) - (53.4160, 53.3840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3940) - (53.4260, 53.4220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3940) - (53.4260, 53.4320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.4320) - (53.4120, 53.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4040, 53.3680) - (53.4160, 53.3940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4040, 53.3940) - (53.4260, 53.4220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (53.4260, 53.3680) - (53.4540, 53.3940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (53.4260, 53.3680) - (53.4640, 53.3940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24596_
+	bbox = (55.7300, 37.5600) - (55.7680, 37.5860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (58.4820, 27.2560) - (58.5200, 27.2820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09778_ net:_22373_
+	bbox = (58.5360, 82.2220) - (58.5840, 82.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22373_ net:u_core.ifid_instr[10]
+	bbox = (58.5360, 82.2960) - (58.5740, 82.3220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[10]
+	bbox = (58.5360, 82.3500) - (58.5740, 82.3760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22373_ net:u_core.ifid_instr[10]
+	bbox = (58.5460, 82.2960) - (58.5740, 82.3220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[24]
+	bbox = (60.1200, 55.6340) - (60.1460, 55.6720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[3\][7]
+	bbox = (60.2640, 62.5740) - (60.3020, 62.6000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24795_ net:_26521_
+	bbox = (60.3280, 63.2240) - (60.3660, 63.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24795_ net:_26521_
+	bbox = (60.3380, 63.2240) - (60.3660, 63.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11109_ net:_26130_
+	bbox = (60.4300, 51.7200) - (60.4560, 51.7680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11109_ net:_26130_
+	bbox = (60.4300, 51.7300) - (60.4520, 51.7580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24818_ net:u_core.ifid_instr[17]
+	bbox = (60.5200, 51.9500) - (60.5580, 51.9760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24818_ net:u_core.ifid_instr[17]
+	bbox = (60.5300, 51.9500) - (60.5580, 51.9760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13304_ net:u_core.ifid_instr[9]
+	bbox = (61.1060, 63.2140) - (61.1440, 63.2400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13304_ net:_24795_
+	bbox = (61.1440, 63.2400) - (61.1700, 63.2880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_13304_ net:_24795_
+	bbox = (61.1480, 63.2500) - (61.1700, 63.2780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (61.2880, 63.4800) - (61.3260, 63.5060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9] net:u_core.rf\[3\][7]
+	bbox = (61.3900, 63.1860) - (61.4120, 63.2140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[19]
+	bbox = (61.4260, 54.0080) - (61.4640, 54.0340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.ifid_instr[9]
+	bbox = (61.5440, 63.2780) - (61.5920, 63.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11146_ net:_26169_
+	bbox = (62.0020, 54.2640) - (62.0300, 54.2900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11146_ net:_26169_
+	bbox = (62.0020, 54.2640) - (62.0400, 54.2900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[18]
+	bbox = (62.0020, 56.4300) - (62.0400, 56.4560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4240, 82.4240) - (62.4360, 82.4500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4240, 82.4240) - (62.4400, 82.4400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4280, 82.4140) - (62.4400, 82.4400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (63.2080, 52.7280) - (63.2460, 52.7540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26136_ net:_26137_
+	bbox = (63.3740, 51.7840) - (63.4000, 51.8220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26136_ net:_26137_
+	bbox = (63.3740, 51.7940) - (63.4000, 51.8220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22752_ net:_22754_
+	bbox = (64.6640, 48.5840) - (64.6900, 48.6320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22752_ net:_22754_
+	bbox = (64.6680, 48.5940) - (64.6900, 48.6220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02431_ net:clknet_8_56__leaf_clk
+	bbox = (64.8080, 48.8240) - (64.8560, 48.8500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (65.6500, 56.5580) - (65.6880, 56.5840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_8_108__leaf_clk
+	bbox = (65.8960, 134.0080) - (65.9440, 134.0340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16271_
+	bbox = (66.2640, 82.5040) - (66.2900, 82.5420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24582_ net:_25811_
+	bbox = (66.4080, 136.8880) - (66.4560, 136.9140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10613_ net:_24582_
+	bbox = (66.4080, 136.9420) - (66.4560, 136.9680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25769_
+	bbox = (66.6000, 119.2240) - (66.6480, 119.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15795_ net:_25703_
+	bbox = (66.6640, 136.3020) - (66.7120, 136.3280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17359_ net:u_core.idex_is_auipc
+	bbox = (67.4060, 147.8580) - (67.4320, 147.8860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17359_ net:u_core.idex_is_auipc
+	bbox = (67.4060, 147.8580) - (67.4320, 147.8960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17359_ net:u_core.idex_is_auipc
+	bbox = (67.4200, 147.8960) - (67.4320, 147.9220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17359_ net:u_core.idex_is_auipc
+	bbox = (67.4200, 147.8960) - (67.4420, 147.9220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_auipc
+	bbox = (67.4320, 147.8220) - (67.4800, 147.8480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_dot4
+	bbox = (67.9440, 137.9020) - (67.9920, 137.9280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26072_
+	bbox = (68.0180, 127.0540) - (68.0600, 127.0580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26072_
+	bbox = (68.0600, 127.0540) - (68.0820, 127.0580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26073_
+	bbox = (68.0720, 127.1500) - (68.1200, 127.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26014_
+	bbox = (68.2000, 82.6800) - (68.2380, 82.7060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_src_imm
+	bbox = (68.3280, 134.7760) - (68.3660, 134.8020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26065_
+	bbox = (68.5300, 140.8460) - (68.5720, 140.8500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16267_ net:_25985_
+	bbox = (68.6960, 81.7780) - (68.7220, 81.7840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16267_ net:_25985_
+	bbox = (68.6960, 81.7840) - (68.7080, 81.8100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16267_ net:_25985_
+	bbox = (68.7000, 81.7740) - (68.7220, 81.7780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25985_
+	bbox = (68.7220, 81.8060) - (68.7640, 81.8100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25976_
+	bbox = (68.7600, 82.6960) - (68.7860, 82.7340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25976_ net:_25980_
+	bbox = (68.8280, 82.5780) - (68.8500, 82.6060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25678_
+	bbox = (69.0320, 79.9820) - (69.0700, 80.0080) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26071_
+	bbox = (69.0800, 129.5180) - (69.0920, 129.5440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26071_
+	bbox = (69.1060, 129.4860) - (69.1480, 129.4900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26071_
+	bbox = (69.1480, 129.4900) - (69.1700, 129.5180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26092_ net:_26103_
+	bbox = (69.4160, 129.3260) - (69.4640, 129.3520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25975_
+	bbox = (69.5280, 81.9020) - (69.5400, 81.9280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25975_
+	bbox = (69.5540, 81.8700) - (69.5960, 81.8740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25975_
+	bbox = (69.5960, 81.8740) - (69.6180, 81.9020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26069_
+	bbox = (69.9920, 126.9040) - (70.0300, 126.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26069_
+	bbox = (69.9920, 127.6720) - (70.0300, 127.6980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26069_
+	bbox = (70.5680, 126.3180) - (70.6060, 126.3440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16468_
+	bbox = (70.7060, 82.6380) - (70.7480, 82.6420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[7]
+	bbox = (70.7560, 132.5580) - (70.7980, 132.5620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26065_
+	bbox = (70.8240, 124.9100) - (70.8720, 124.9360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16479_ net:_16489_
+	bbox = (71.1440, 85.6780) - (71.1920, 85.7040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[4]
+	bbox = (71.2180, 126.9680) - (71.2560, 126.9940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[23]
+	bbox = (71.2720, 135.6620) - (71.3100, 135.6880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16475_ net:_16481_
+	bbox = (71.3360, 82.6800) - (71.3840, 82.7060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24625_ net:u_core.ifid_instr[4]
+	bbox = (71.4640, 127.0860) - (71.5120, 127.1120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24625_
+	bbox = (71.5120, 127.1220) - (71.5380, 127.1600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24625_
+	bbox = (71.5120, 127.1540) - (71.5380, 127.1600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[4] net:clknet_8_105__leaf_clk
+	bbox = (71.7580, 127.6880) - (71.7840, 127.7360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25992_
+	bbox = (71.9600, 82.8340) - (71.9860, 82.8720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25909_ net:_25952_
+	bbox = (72.1040, 114.5520) - (72.1520, 114.5780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17103_
+	bbox = (72.3600, 107.1180) - (72.4080, 107.1440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17103_
+	bbox = (72.3700, 107.1180) - (72.3980, 107.1440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02245_ net:_02267_
+	bbox = (72.9360, 78.2540) - (72.9840, 78.2800) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16474_ net:_26013_
+	bbox = (72.9360, 82.4880) - (72.9840, 82.5140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25678_
+	bbox = (72.9740, 79.9440) - (73.0000, 79.9820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25720_ net:_25940_
+	bbox = (73.0000, 115.1280) - (73.0480, 115.1540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17104_ net:_17118_
+	bbox = (73.0100, 105.6460) - (73.0380, 105.6720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17104_ net:_17118_
+	bbox = (73.0100, 105.6460) - (73.0480, 105.6720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17104_
+	bbox = (73.0100, 105.7200) - (73.0480, 105.7460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25720_ net:_25940_
+	bbox = (73.0480, 115.0900) - (73.0740, 115.1180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25720_ net:_25940_
+	bbox = (73.0480, 115.0900) - (73.0740, 115.1280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16474_ net:_26001_
+	bbox = (73.2300, 82.5780) - (73.2560, 82.6160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_18754_ net:_19021_
+	bbox = (74.4080, 115.0000) - (74.4560, 115.0260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_19534_ net:_19697_
+	bbox = (75.0960, 132.5900) - (75.1080, 132.6160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_19534_ net:_19697_
+	bbox = (76.0080, 132.5900) - (76.0560, 132.6160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_lui
+	bbox = (78.7340, 139.5920) - (78.7600, 139.6300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22396_ net:_22427_
+	bbox = (78.8240, 81.2720) - (78.8720, 81.2980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22396_ net:_22427_
+	bbox = (78.8340, 81.2720) - (78.8620, 81.2980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15954_ net:u_core.idex_pc[1]
+	bbox = (79.0160, 139.3100) - (79.0640, 139.3360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_pc[1]
+	bbox = (79.1440, 140.2700) - (79.1820, 140.2960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_pc[1]
+	bbox = (79.1540, 140.3440) - (79.1920, 140.3700) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15953_ net:_15954_
+	bbox = (79.1960, 139.2820) - (79.2180, 139.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15953_ net:u_core.idex_is_auipc
+	bbox = (79.2460, 139.2820) - (79.2680, 139.3100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17030_ net:_17032_
+	bbox = (79.2720, 93.2940) - (79.3100, 93.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17030_ net:_17032_
+	bbox = (79.2820, 93.2940) - (79.3100, 93.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17032_ net:_25976_
+	bbox = (79.3100, 93.1920) - (79.3360, 93.2400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22396_
+	bbox = (80.5520, 81.1980) - (80.6000, 81.2240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22396_
+	bbox = (80.5520, 81.2720) - (80.5900, 81.2980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22396_
+	bbox = (80.5620, 82.3500) - (80.6000, 82.3760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[27]
+	bbox = (81.1280, 79.5340) - (81.1760, 79.5600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22419_ net:_22420_
+	bbox = (81.9340, 80.3380) - (81.9560, 80.3660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22419_ net:_22420_
+	bbox = (82.0120, 80.3380) - (82.0340, 80.3660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26067_
+	bbox = (82.7920, 85.6140) - (82.8400, 85.6400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25968_
+	bbox = (84.6480, 97.0060) - (84.6960, 97.0320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02008_ net:_25859_
+	bbox = (85.3520, 85.4220) - (85.4000, 85.4480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.pc[23] net:u_core.pc[27]
+	bbox = (85.3900, 174.8660) - (85.4160, 174.9040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[31]
+	bbox = (85.4000, 81.6820) - (85.4260, 81.7200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22429_ net:_25003_
+	bbox = (85.4040, 80.7860) - (85.4260, 80.8140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25995_
+	bbox = (85.4160, 98.4880) - (85.4540, 98.5140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.pc[27]
+	bbox = (85.4160, 174.8300) - (85.4540, 174.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15134_ net:_29753_
+	bbox = (85.4800, 88.5580) - (85.5280, 88.5840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_29753_ net:clknet_8_192__leaf_clk
+	bbox = (85.4800, 88.6320) - (85.5280, 88.6580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22391_
+	bbox = (86.1840, 84.1420) - (86.2320, 84.1680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (86.2320, 117.0100) - (86.2580, 117.0480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (86.2320, 117.0420) - (86.2440, 117.0480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (86.2440, 117.0380) - (86.3000, 117.0420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25038_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.7660) - (86.4240, 70.7920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25037_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.8300) - (86.4240, 70.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25037_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.8400) - (86.4240, 70.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25037_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.8400) - (86.4240, 70.8660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_23538_ net:_25037_
+	bbox = (86.3760, 70.9040) - (86.4140, 70.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_23538_ net:_25037_
+	bbox = (86.3860, 70.9040) - (86.4140, 70.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6160, 98.5420) - (86.6320, 98.5680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6160, 98.5520) - (86.6280, 98.5780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6160, 98.5520) - (86.6320, 98.5680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25995_ net:_26020_
+	bbox = (86.8120, 98.5420) - (86.8240, 98.5680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26004_
+	bbox = (87.2720, 100.7920) - (87.3200, 100.8180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22335_
+	bbox = (87.3460, 78.7660) - (87.3840, 78.7920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22335_ net:_22401_
+	bbox = (88.0400, 81.5280) - (88.0880, 81.5540) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_18728_
+	bbox = (88.4620, 107.0800) - (88.4880, 107.1180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10868_ net:_10899_
+	bbox = (88.9240, 140.8400) - (88.9360, 140.8460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10884_
+	bbox = (89.0380, 140.9740) - (89.0600, 140.9780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10884_
+	bbox = (89.0600, 140.9740) - (89.1020, 140.9780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_dot4
+	bbox = (89.1760, 127.9540) - (89.2020, 127.9920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10884_ net:_10936_
+	bbox = (89.3580, 141.0060) - (89.3800, 141.0100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (91.8540, 118.6740) - (91.8800, 118.7120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (91.8800, 116.4620) - (91.9180, 116.4880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_ net:u_core.idex_src_imm
+	bbox = (91.8800, 118.6380) - (91.9280, 118.6640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26118_ net:u_core.idex_src_imm
+	bbox = (91.8900, 118.6380) - (91.9180, 118.6640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_src_imm
+	bbox = (92.1200, 118.1620) - (92.1460, 118.2000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15516_
+	bbox = (92.1740, 118.4180) - (92.2000, 118.4560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_pc[23]
+	bbox = (92.1880, 152.5300) - (92.2100, 152.5580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_pc[23] net:clknet_8_209__leaf_clk
+	bbox = (92.2380, 152.5300) - (92.2600, 152.5580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_8_213__leaf_clk
+	bbox = (92.3280, 162.6060) - (92.3760, 162.6320) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22571_ net:_22572_
+	bbox = (92.9420, 166.8020) - (92.9640, 166.8300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.pc[27] net:u_npu.a_ptr[5]
+	bbox = (93.7360, 174.9580) - (93.7840, 174.9840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24225_ net:_24663_
+	bbox = (95.1280, 57.0700) - (95.1400, 57.0960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_auipc
+	bbox = (95.2080, 130.0400) - (95.2560, 130.0660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_23526_ net:u_npu.cfg_ctrl[0]
+	bbox = (95.4640, 56.3660) - (95.5120, 56.3920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_imm[30]
+	bbox = (95.9220, 130.7340) - (95.9600, 130.7600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26065_
+	bbox = (96.1680, 132.4620) - (96.2200, 132.4660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26065_
+	bbox = (96.1780, 132.4620) - (96.2200, 132.4660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15286_
+	bbox = (96.8180, 111.1500) - (96.8560, 111.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[3]
+	bbox = (96.9360, 171.5120) - (96.9740, 171.5380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[17] net:u_npu.b_ptr[21]
+	bbox = (97.3200, 175.0220) - (97.3680, 175.0480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[17]
+	bbox = (97.3200, 175.0960) - (97.3680, 175.1220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_8_198__leaf_clk
+	bbox = (97.4480, 107.6940) - (97.4960, 107.7200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:clknet_8_215__leaf_clk
+	bbox = (97.7680, 159.4160) - (97.8060, 159.4420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24724_
+	bbox = (97.9440, 165.9700) - (97.9700, 166.0080) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25557_
+	bbox = (98.1520, 107.9500) - (98.2000, 107.9760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[17]
+	bbox = (98.1520, 175.0860) - (98.2000, 175.1120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[29]
+	bbox = (98.5360, 175.1600) - (98.5840, 175.1860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[11] net:u_npu.b_ptr[6]
+	bbox = (98.6000, 174.4560) - (98.6480, 174.4820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25558_
+	bbox = (98.7280, 107.8320) - (98.7760, 107.8580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[18] net:u_npu.b_ptr[3]
+	bbox = (98.8560, 173.8700) - (98.9040, 173.8960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[18]
+	bbox = (98.8560, 173.9340) - (98.9040, 173.9600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[18]
+	bbox = (98.8560, 173.9440) - (98.9040, 173.9600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[18]
+	bbox = (98.8560, 173.9440) - (98.9040, 173.9700) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 173.9980) - (98.9040, 174.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0080) - (98.9040, 174.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0080) - (98.9040, 174.0340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0620) - (98.9040, 174.0880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0720) - (98.9040, 174.0880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0720) - (98.9040, 174.0980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.8560, 174.1360) - (98.9040, 174.1620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[0] net:u_npu.b_ptr[28]
+	bbox = (98.8560, 174.6380) - (98.9040, 174.6640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8560, 174.7020) - (98.9040, 174.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8560, 174.7120) - (98.9040, 174.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[21] net:u_npu.b_ptr[4]
+	bbox = (98.8560, 174.9040) - (98.9040, 174.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[1] net:u_npu.b_ptr[29]
+	bbox = (98.8560, 175.2780) - (98.8940, 175.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2780) - (98.9040, 175.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2880) - (98.9040, 175.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2880) - (98.9040, 175.3140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8660, 174.7020) - (98.8940, 174.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8660, 174.7120) - (98.8940, 174.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13]
+	bbox = (98.8660, 174.7760) - (98.9040, 174.8020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (98.8660, 174.8300) - (98.8940, 174.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (98.8660, 174.8300) - (98.9040, 174.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (98.8660, 175.2140) - (98.9040, 175.2400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[1] net:u_npu.b_ptr[29]
+	bbox = (98.8660, 175.2780) - (98.8940, 175.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9040, 174.1360) - (98.9200, 174.1520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[8] net:dmem_wdata[9]
+	bbox = (98.9200, 85.3680) - (98.9680, 85.3940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9200, 174.1260) - (98.9680, 174.1520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[25] net:u_npu.a_ptr[6]
+	bbox = (98.9200, 174.2000) - (98.9680, 174.2260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26075_
+	bbox = (98.9840, 115.7580) - (99.0320, 115.7840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_19514_
+	bbox = (98.9840, 148.0880) - (99.0320, 148.1140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_25843_
+	bbox = (99.0220, 148.4340) - (99.0440, 148.4620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_19514_
+	bbox = (99.0320, 148.0500) - (99.0580, 148.0780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_19514_
+	bbox = (99.0320, 148.0500) - (99.0580, 148.0880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.4320, 94.8940) - (99.4800, 94.9200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.4320, 94.9040) - (99.4800, 94.9200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.4320, 94.9040) - (99.4800, 94.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15381_
+	bbox = (99.4920, 112.5580) - (99.5340, 112.5620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.7260, 94.8660) - (99.7480, 94.8940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.7260, 94.8940) - (99.7480, 94.8980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.7480, 94.8620) - (99.7900, 94.8660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25941_
+	bbox = (102.9520, 130.2220) - (103.0000, 130.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (103.5280, 174.0620) - (103.5760, 174.0880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15506_ net:_15509_
+	bbox = (103.7040, 126.5200) - (103.7160, 126.5460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15506_ net:_26057_
+	bbox = (105.3200, 127.0860) - (105.3680, 127.1120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[0] net:u_npu.b_ptr[24]
+	bbox = (106.2160, 174.5740) - (106.2640, 174.6000) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_03703_
+	bbox = (106.2540, 19.6560) - (106.2800, 19.6940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_20166_ net:_20181_
+	bbox = (106.6480, 132.4560) - (106.6740, 132.4620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_20166_ net:_20181_
+	bbox = (106.6480, 132.4560) - (106.6740, 132.5040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_mul
+	bbox = (106.9200, 142.4460) - (106.9680, 142.4720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24699_
+	bbox = (107.0480, 24.3660) - (107.0960, 24.3920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.4960, 174.8300) - (107.5440, 174.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[21] net:u_npu.b_ptr[4]
+	bbox = (107.4960, 174.9040) - (107.5340, 174.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[21] net:u_npu.b_ptr[4]
+	bbox = (107.5060, 174.9040) - (107.5340, 174.9300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5440, 174.8400) - (107.5600, 174.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5440, 174.8400) - (107.5600, 174.8660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[17]
+	bbox = (107.5600, 175.0860) - (107.6080, 175.1120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5600, 175.1500) - (107.6080, 175.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5600, 175.1600) - (107.6080, 175.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5600, 175.1600) - (107.6080, 175.1860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (107.5600, 175.2240) - (107.6080, 175.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[1] net:u_npu.b_ptr[29]
+	bbox = (107.5600, 175.2780) - (107.6080, 175.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[17]
+	bbox = (107.6080, 175.0960) - (107.6240, 175.1120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[17]
+	bbox = (107.6080, 175.0960) - (107.6240, 175.1220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (107.6080, 175.1860) - (107.6340, 175.2140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[29]
+	bbox = (107.6080, 175.1860) - (107.6340, 175.2240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[17] net:u_npu.b_ptr[21]
+	bbox = (107.6240, 175.0220) - (107.6720, 175.0480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[3]
+	bbox = (107.8800, 55.6080) - (107.9280, 55.6340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15627_
+	bbox = (108.3920, 154.7340) - (108.4400, 154.7600) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15627_ net:_25798_
+	bbox = (108.4400, 154.8080) - (108.4520, 154.8340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_19984_
+	bbox = (109.4800, 136.1200) - (109.5280, 136.1460) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3200, 129.3300) - (111.3460, 129.3360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3200, 129.3360) - (111.3320, 129.3620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3460, 129.3260) - (111.3740, 129.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3460, 129.3260) - (111.4380, 129.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3460, 129.3580) - (111.3880, 129.3620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (111.3880, 129.3580) - (111.4100, 129.3620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[1\].u_pe.acc[17]
+	bbox = (112.5900, 82.6380) - (112.6120, 82.6420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[1\].u_pe.acc[17]
+	bbox = (112.6120, 82.6380) - (112.6680, 82.6420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[1\].u_pe.acc[17]
+	bbox = (112.6160, 82.2320) - (112.6640, 82.2580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17692_
+	bbox = (112.6260, 159.4800) - (112.6640, 159.5060) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[1\].u_pe.acc[17]
+	bbox = (112.6540, 82.6100) - (112.6800, 82.6480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[1\].u_pe.acc[17]
+	bbox = (112.6680, 82.6420) - (112.6800, 82.6480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_23081_
+	bbox = (112.7280, 72.6480) - (112.7540, 72.6860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15547_
+	bbox = (112.7540, 132.6000) - (112.7920, 132.6260) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_17680_
+	bbox = (113.2560, 161.6560) - (113.2940, 161.6820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_23499_
+	bbox = (113.3840, 62.7020) - (113.4220, 62.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15618_
+	bbox = (113.4580, 137.9340) - (113.5000, 137.9380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15608_
+	bbox = (114.0720, 136.9040) - (114.0980, 136.9420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[7]
+	bbox = (115.0480, 90.2860) - (115.0960, 90.3120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15619_
+	bbox = (115.3040, 137.7840) - (115.3520, 137.8100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3520, 87.9440) - (115.3680, 87.9920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3520, 87.9540) - (115.3640, 87.9820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3560, 87.9540) - (115.3640, 87.9820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3560, 87.9540) - (115.3680, 87.9820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[7]
+	bbox = (115.3680, 91.8320) - (115.4160, 91.8580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[7]
+	bbox = (115.5600, 85.6780) - (115.5980, 85.7040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[5]
+	bbox = (117.9380, 92.2700) - (117.9760, 92.2960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_28604_
+	bbox = (118.0560, 82.6060) - (118.1580, 82.6100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_28604_
+	bbox = (118.1040, 82.5780) - (118.1300, 82.6380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.out8
+	bbox = (118.2480, 73.9760) - (118.2960, 74.0020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_10386_ net:_22897_
+	bbox = (119.0260, 62.6380) - (119.0640, 62.6640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (119.9500, 84.3600) - (119.9760, 84.3980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[2]
+	bbox = (122.1360, 84.1140) - (122.1620, 84.1520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15608_ net:_18691_
+	bbox = (122.7280, 124.1520) - (122.7760, 124.1780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_16193_
+	bbox = (124.2640, 129.4640) - (124.3020, 129.4900) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25756_
+	bbox = (124.7860, 148.0140) - (124.8240, 148.0400) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15616_
+	bbox = (125.0800, 130.8980) - (125.1060, 130.9360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15618_
+	bbox = (125.6080, 129.3900) - (125.6460, 129.4160) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[12]
+	bbox = (125.7360, 81.7840) - (125.7740, 81.8100) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (125.7360, 82.1580) - (125.7840, 82.1840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (125.7360, 82.1680) - (125.7840, 82.1840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (125.7360, 82.1680) - (125.7840, 82.1940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.7360, 82.2320) - (125.7840, 82.2580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.7360, 82.2860) - (125.7840, 82.3120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[14]
+	bbox = (125.7360, 82.8720) - (125.7740, 82.8980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2220) - (125.8000, 82.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2320) - (125.8000, 82.2480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2960) - (125.8000, 82.3120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2960) - (125.8000, 82.3220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15616_
+	bbox = (125.9280, 134.7020) - (125.9760, 134.7280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02842_
+	bbox = (126.1200, 89.2080) - (126.1680, 89.2340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02863_ net:imem_rdata[29]
+	bbox = (126.3760, 89.0700) - (126.4240, 89.0960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02863_ net:imem_rdata[29]
+	bbox = (126.3860, 89.0700) - (126.4140, 89.0960) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02807_ net:imem_rdata[20]
+	bbox = (126.6320, 87.1500) - (126.6800, 87.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02807_
+	bbox = (126.6800, 87.2240) - (126.6920, 87.2500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:imem_rdata[21]
+	bbox = (126.6960, 86.7120) - (126.7340, 86.7380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (126.6960, 122.8080) - (126.7340, 122.8340) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02808_
+	bbox = (126.7340, 86.5360) - (126.7600, 86.5740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02749_ net:_24683_
+	bbox = (131.3040, 85.5600) - (131.3520, 85.5860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24683_
+	bbox = (131.4960, 85.4320) - (131.5440, 85.4480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24683_
+	bbox = (131.4960, 85.4320) - (131.5440, 85.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24683_
+	bbox = (131.5060, 85.4320) - (131.5340, 85.4480) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_24683_
+	bbox = (131.5060, 85.4320) - (131.5340, 85.4580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.4400, 124.7180) - (132.4520, 124.7440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5300, 124.8460) - (132.5720, 124.8500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15607_ net:_25922_
+	bbox = (132.5720, 124.8460) - (132.5940, 124.8500) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[7]
+	bbox = (132.7220, 87.0960) - (132.7600, 87.1220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:imem_rdata[20]
+	bbox = (133.4540, 86.5360) - (133.4800, 86.5740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01304_ net:imem_rdata[21]
+	bbox = (134.3120, 86.7760) - (134.3600, 86.8020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02495_ net:_29110_
+	bbox = (134.8620, 78.8020) - (134.8840, 78.8300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02654_
+	bbox = (135.2080, 88.1100) - (135.2460, 88.1360) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[7]
+	bbox = (136.0400, 85.8160) - (136.0780, 85.8420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[2]
+	bbox = (137.1920, 86.9580) - (137.2300, 86.9840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02621_
+	bbox = (138.4080, 86.3920) - (138.4560, 86.4180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[0]
+	bbox = (138.5460, 81.7100) - (138.5880, 81.7140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[0]
+	bbox = (139.0220, 81.7360) - (139.0480, 81.7420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[0]
+	bbox = (139.0220, 81.7360) - (139.0480, 81.7740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[0]
+	bbox = (139.0960, 81.7360) - (139.1220, 81.7740) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_15668_
+	bbox = (139.2140, 112.3920) - (139.2400, 112.4300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_25746_
+	bbox = (140.4020, 152.0460) - (140.4400, 152.0720) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02579_
+	bbox = (142.2580, 90.1580) - (142.3000, 90.1620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02579_
+	bbox = (142.3000, 90.1580) - (142.3220, 90.1620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02579_
+	bbox = (142.3500, 90.2480) - (142.3760, 90.2860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02513_
+	bbox = (142.8720, 82.5140) - (142.8980, 82.5520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02513_
+	bbox = (142.8720, 82.5460) - (142.8980, 82.5520) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b3_d3[4]
+	bbox = (145.1280, 46.3920) - (145.1760, 46.4180) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[1\].COL\[1\].u_pe.a_o[1]
+	bbox = (146.8560, 24.7600) - (146.9040, 24.7860) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:imem_rdata[30] net:imem_rdata[31]
+	bbox = (146.9200, 88.5040) - (146.9580, 88.5300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:imem_rdata[30] net:imem_rdata[31]
+	bbox = (146.9300, 88.5040) - (146.9580, 88.5300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09250_
+	bbox = (147.7520, 87.9820) - (147.7900, 88.0080) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09624_
+	bbox = (148.8400, 91.6400) - (148.8780, 91.6660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09272_
+	bbox = (152.1040, 89.3360) - (152.1420, 89.3620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[27] net:dmem_wdata[28]
+	bbox = (152.6160, 84.3980) - (152.6640, 84.4240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[27] net:dmem_wdata[29]
+	bbox = (152.6160, 84.4720) - (152.6540, 84.4980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01272_ net:imem_rdata[14]
+	bbox = (152.6160, 85.9980) - (152.6540, 86.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01272_ net:imem_rdata[12]
+	bbox = (152.6160, 86.0720) - (152.6640, 86.0980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09245_ net:imem_rdata[30]
+	bbox = (152.6160, 88.8880) - (152.6640, 88.9140) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09900_ net:npu_c_wdata[12]
+	bbox = (152.6160, 102.0720) - (152.6640, 102.0980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[27] net:dmem_wdata[29]
+	bbox = (152.6260, 84.4720) - (152.6540, 84.4980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01272_ net:imem_rdata[14]
+	bbox = (152.6260, 85.9980) - (152.6540, 86.0240) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.fetch
+	bbox = (154.6740, 90.1900) - (154.7160, 90.1940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.fetch
+	bbox = (154.7160, 90.1940) - (154.7380, 90.2220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.fetch
+	bbox = (157.6080, 90.9360) - (157.6460, 90.9620) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b2_d2[3]
+	bbox = (158.4500, 51.6940) - (158.4880, 51.7200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b2_d2[1]
+	bbox = (158.6960, 61.7420) - (158.7440, 61.7680) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01302_ net:_01304_
+	bbox = (159.4000, 86.8300) - (159.4480, 86.8560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01304_ net:_01305_
+	bbox = (159.4480, 86.6640) - (159.4740, 86.7120) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_01304_ net:_01305_
+	bbox = (159.4480, 86.6740) - (159.4740, 86.7020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_b_rdata[4]
+	bbox = (160.1640, 96.3760) - (160.2060, 96.4020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_b_rdata[4]
+	bbox = (160.1640, 96.3980) - (160.2060, 96.4020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_09445_
+	bbox = (162.7380, 91.0540) - (162.7800, 91.0580) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_08707_
+	bbox = (165.8000, 80.0560) - (165.8480, 80.0820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_addr[6] net:u_npu.cfg_c[21]
+	bbox = (166.1200, 101.3040) - (166.1680, 101.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_addr[6] net:u_npu.cfg_c[21]
+	bbox = (166.1680, 101.2940) - (166.1840, 101.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:npu_c_addr[6] net:u_npu.cfg_c[21]
+	bbox = (166.1680, 101.3040) - (166.1840, 101.3200) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[12] net:clknet_8_189__leaf_clk
+	bbox = (166.9520, 81.8380) - (167.0000, 81.8640) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_wdata[12]
+	bbox = (166.9520, 81.9020) - (167.0000, 81.9280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_wdata[12]
+	bbox = (166.9520, 81.9120) - (167.0000, 81.9280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_wdata[12]
+	bbox = (166.9520, 81.9120) - (167.0000, 81.9380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (166.9520, 81.9760) - (167.0000, 82.0020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.b1_d1[1]
+	bbox = (167.0000, 77.6400) - (167.0260, 77.6780) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1020) - (167.0640, 85.1280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1120) - (167.0640, 85.1280) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1120) - (167.0640, 85.1380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[9] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1760) - (167.0640, 85.2020) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[8] net:dmem_wdata[9]
+	bbox = (167.0160, 85.2300) - (167.0640, 85.2560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[8] net:dmem_wstrb[0]
+	bbox = (167.0160, 85.3040) - (167.0640, 85.3300) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wstrb[0] net:dmem_wstrb[1]
+	bbox = (167.0160, 85.3580) - (167.0640, 85.3840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wstrb[0] net:dmem_wstrb[1]
+	bbox = (167.0640, 85.3840) - (167.0900, 85.4220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wstrb[0] net:dmem_wstrb[1]
+	bbox = (167.0640, 85.3940) - (167.0900, 85.4220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:dmem_wstrb[0] net:dmem_wstrb[1]
+	bbox = (167.0640, 85.4160) - (167.0900, 85.4220) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.0640, 156.4620) - (167.0760, 156.4880) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.0640, 156.4880) - (167.0900, 156.4940) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.0900, 156.4620) - (167.1320, 156.4660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.0900, 156.4940) - (167.1180, 156.4980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.0900, 156.4940) - (167.1820, 156.4980) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6]
+	bbox = (167.1320, 156.4620) - (167.1540, 156.4660) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[3\].u_pe.b_o[6] net:u_npu.ROW\[3\].COL\[2\].u_pe.a_o[4]
+	bbox = (167.4520, 156.2160) - (167.4640, 156.2420) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_08730_
+	bbox = (167.8860, 77.8960) - (167.9120, 77.9440) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_08734_
+	bbox = (168.0880, 77.1380) - (168.1140, 77.1760) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[5]
+	bbox = (168.1780, 77.1120) - (168.2160, 77.1380) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[5] net:u_npu.b1_d1[1]
+	bbox = (170.0880, 75.6300) - (170.1360, 75.6560) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_08956_
+	bbox = (170.5100, 62.3440) - (170.5360, 62.3820) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[15\][19]
+	bbox = (3.5700, 145.5280) - (3.6080, 145.5540) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_06846_ net:_15013_
+	bbox = (3.8540, 126.6960) - (3.8800, 126.7440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15013_ net:_22685_
+	bbox = (3.9280, 126.6960) - (3.9540, 126.7440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[19]
+	bbox = (4.0460, 140.1040) - (4.0720, 140.1520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[20]
+	bbox = (4.0560, 37.3300) - (4.0820, 37.3680) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24589_
+	bbox = (4.7500, 117.5760) - (4.7760, 117.6240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24589_
+	bbox = (4.7760, 117.5500) - (4.8140, 117.5760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[8]
+	bbox = (5.7360, 37.4860) - (5.7840, 37.5120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[8]
+	bbox = (5.7360, 37.4960) - (5.7840, 37.5120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (6.1680, 64.8400) - (6.1940, 64.8780) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_12207_ net:u_core.ifid_instr[8]
+	bbox = (6.1840, 145.4640) - (6.2320, 145.4900) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24591_
+	bbox = (6.2480, 35.0000) - (6.2960, 35.0160) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22684_ net:u_core.ifid_instr[15]
+	bbox = (6.9260, 32.6480) - (6.9520, 32.6960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22684_ net:_24601_
+	bbox = (6.9620, 32.6960) - (6.9900, 32.7220) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22684_ net:_24601_
+	bbox = (6.9620, 32.6960) - (7.0000, 32.7220) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22684_ net:_24601_
+	bbox = (7.0000, 32.6480) - (7.0260, 32.6960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[3\][18]
+	bbox = (8.4720, 82.2580) - (8.4980, 82.2960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_17__leaf_clk
+	bbox = (8.8560, 61.8960) - (8.8820, 61.9440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[29\][28]
+	bbox = (9.0640, 37.3580) - (9.1020, 37.3840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (9.6140, 116.4340) - (9.6400, 116.4720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24589_
+	bbox = (10.7020, 34.8880) - (10.7280, 34.9260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[24\][28]
+	bbox = (10.8940, 37.2560) - (10.9200, 37.2940) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[24\][28]
+	bbox = (10.9200, 37.2300) - (10.9680, 37.2560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[24\][28]
+	bbox = (10.9300, 37.2300) - (10.9580, 37.2560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[17\][10]
+	bbox = (11.2140, 61.8420) - (11.2400, 61.8800) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22719_ net:u_core.ifid_instr[23]
+	bbox = (11.4160, 71.9440) - (11.4420, 71.9920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (12.5040, 127.7620) - (12.5300, 127.8000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24600_
+	bbox = (13.4640, 132.3060) - (13.4900, 132.3440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[28]
+	bbox = (14.2860, 40.3280) - (14.3120, 40.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[28]
+	bbox = (14.2960, 40.3280) - (14.3120, 40.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24774_
+	bbox = (14.6160, 55.8160) - (14.6320, 55.8640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24774_
+	bbox = (14.6160, 55.8160) - (14.6420, 55.8640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[26\][9]
+	bbox = (14.6160, 106.5040) - (14.6420, 106.5420) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24590_
+	bbox = (14.7700, 128.7500) - (14.8080, 128.7760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10487_
+	bbox = (15.0900, 56.5040) - (15.1280, 56.5300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (15.1440, 106.3500) - (15.1820, 106.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (15.1920, 97.7360) - (15.2180, 97.7740) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (15.6400, 97.9380) - (15.6660, 97.9760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[27\][28]
+	bbox = (15.7680, 40.4560) - (15.7940, 40.4940) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[31\][31]
+	bbox = (16.0780, 130.3120) - (16.1040, 130.3500) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (16.2160, 129.2240) - (16.2420, 129.2620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (17.3580, 129.2340) - (17.3840, 129.2720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[26\][31]
+	bbox = (17.8160, 126.8020) - (17.8420, 126.8400) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.2940) - (18.2640, 109.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.3040) - (18.2640, 109.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13257_ net:u_core.rf\[20\][6]
+	bbox = (18.2160, 109.3040) - (18.2640, 109.3300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_06846_
+	bbox = (18.3180, 95.2500) - (18.3440, 95.2880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14739_ net:_14807_
+	bbox = (19.0860, 41.8480) - (19.1120, 41.8640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14739_ net:_14807_
+	bbox = (19.0960, 41.8480) - (19.1120, 41.8640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14739_ net:_14807_
+	bbox = (19.0960, 41.8480) - (19.1220, 41.8640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25634_
+	bbox = (19.1760, 41.3360) - (19.2140, 41.3620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24594_
+	bbox = (20.1360, 152.5040) - (20.1840, 152.5200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (20.2380, 79.8900) - (20.2640, 79.9280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13140_ net:u_core.ifid_instr[10]
+	bbox = (20.4300, 44.1680) - (20.4560, 44.2160) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13140_ net:_15081_
+	bbox = (20.5040, 44.1680) - (20.5300, 44.2160) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13529_
+	bbox = (20.9420, 94.1620) - (20.9680, 94.2000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24594_ net:_26387_
+	bbox = (21.4540, 67.2720) - (21.4800, 67.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24596_
+	bbox = (21.7840, 40.3280) - (21.8100, 40.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26354_ net:_26355_
+	bbox = (22.9900, 45.9600) - (23.0160, 46.0080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (23.1540, 51.6940) - (23.1920, 51.7200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11066_
+	bbox = (23.5280, 57.5920) - (23.5760, 57.6080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.ifid_instr[23]
+	bbox = (23.5760, 58.7700) - (23.6020, 58.7980) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22] net:u_core.ifid_instr[23]
+	bbox = (23.5760, 58.7700) - (23.6020, 58.8080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_12906_
+	bbox = (24.0400, 65.7100) - (24.0780, 65.7360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[21]
+	bbox = (24.2960, 98.4880) - (24.3440, 98.5040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10417_
+	bbox = (24.7180, 105.9920) - (24.7440, 106.0300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (25.1280, 106.3600) - (25.1760, 106.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[7\][8]
+	bbox = (25.4480, 133.3040) - (25.4960, 133.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[2\][3]
+	bbox = (25.9600, 107.8960) - (26.0080, 107.9120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10417_
+	bbox = (26.0720, 72.8500) - (26.0980, 72.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (26.1520, 149.8800) - (26.2000, 149.8960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_28__leaf_clk
+	bbox = (26.4080, 72.5040) - (26.4560, 72.5200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (27.1760, 155.4480) - (27.2240, 155.4640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14842_
+	bbox = (27.7520, 37.8160) - (27.8000, 37.8320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[8]
+	bbox = (27.9180, 131.5920) - (27.9440, 131.6400) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14842_ net:u_core.ifid_instr[15]
+	bbox = (27.9820, 38.3760) - (28.0080, 38.4240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14842_ net:u_core.ifid_instr[15]
+	bbox = (27.9920, 38.3760) - (28.0080, 38.4240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14842_ net:u_core.ifid_instr[15]
+	bbox = (27.9920, 38.3760) - (28.0180, 38.4240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15] net:u_core.memwb_result[13]
+	bbox = (28.0560, 38.3760) - (28.0820, 38.4240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (28.2000, 90.9360) - (28.2480, 90.9520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[16]
+	bbox = (29.0320, 78.3920) - (29.0800, 78.4080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (29.5920, 88.7760) - (29.6180, 88.8140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (29.8380, 74.8980) - (29.8640, 74.9360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11553_ net:u_core.ifid_instr[11]
+	bbox = (30.5520, 128.6480) - (30.5780, 128.6960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[11]
+	bbox = (30.6700, 131.5380) - (30.6960, 131.5760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (30.6800, 75.5280) - (30.7060, 75.5660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[10\][8]
+	bbox = (30.9900, 132.2320) - (31.0160, 132.2800) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (31.0000, 154.8880) - (31.0260, 154.9260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (31.5760, 152.8500) - (31.6020, 152.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14463_ net:u_core.rf\[25\][27]
+	bbox = (31.7940, 59.5020) - (31.8220, 59.5060) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14463_ net:u_core.rf\[25\][27]
+	bbox = (31.7940, 59.5020) - (31.8860, 59.5060) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[25\][27]
+	bbox = (31.8220, 59.4640) - (31.8480, 59.5020) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14738_
+	bbox = (31.8860, 147.9760) - (31.9120, 148.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[5\][25]
+	bbox = (32.5260, 73.2980) - (32.5520, 73.3360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24591_ net:u_core.rf\[5\][25]
+	bbox = (32.5260, 73.6720) - (32.5520, 73.7200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[16]
+	bbox = (32.5260, 127.1760) - (32.5520, 127.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24591_
+	bbox = (32.5900, 73.9280) - (32.6160, 73.9660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[19]
+	bbox = (33.1660, 115.5280) - (33.1920, 115.5660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[15\][8]
+	bbox = (33.2560, 130.4880) - (33.3040, 130.5040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[23]
+	bbox = (34.3440, 125.8160) - (34.3920, 125.8320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (35.5600, 67.8960) - (35.6080, 67.9120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9440, 57.0800) - (35.9920, 57.0960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9440, 57.0800) - (35.9920, 57.1060) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10451_
+	bbox = (35.9440, 78.0080) - (35.9920, 78.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9540, 57.0800) - (35.9820, 57.0960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (35.9540, 57.0800) - (35.9820, 57.1060) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24594_ net:_24596_
+	bbox = (36.8140, 72.5840) - (36.8400, 72.6320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24594_ net:_24596_
+	bbox = (36.8880, 72.5840) - (36.9140, 72.6320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_rs1v[28] net:u_core.ifid_instr[7]
+	bbox = (38.4500, 72.0560) - (38.4780, 72.0820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_rs1v[28] net:u_core.ifid_instr[7]
+	bbox = (38.4500, 72.0560) - (38.4880, 72.0820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_rs1v[28] net:u_core.ifid_instr[7]
+	bbox = (38.4880, 72.0180) - (38.5140, 72.0460) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_rs1v[28] net:u_core.ifid_instr[7]
+	bbox = (38.4880, 72.0180) - (38.5140, 72.0560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[20]
+	bbox = (38.5680, 59.8960) - (38.6160, 59.9120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25994_ net:u_core.idex_rs1v[28]
+	bbox = (38.6060, 71.9760) - (38.6320, 72.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25994_ net:u_core.idex_rs1v[28]
+	bbox = (38.6060, 72.0180) - (38.6320, 72.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25994_ net:u_core.memwb_result[28]
+	bbox = (38.6800, 71.9760) - (38.7060, 72.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11441_ net:_25994_
+	bbox = (38.6800, 71.9860) - (38.7060, 72.0140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11441_ net:_25994_
+	bbox = (38.6800, 71.9860) - (38.7060, 72.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24593_
+	bbox = (39.5020, 59.4640) - (39.5280, 59.5020) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24587_
+	bbox = (39.5380, 59.4380) - (39.5660, 59.4640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24587_
+	bbox = (39.5380, 59.4380) - (39.5760, 59.4640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25839_
+	bbox = (40.2320, 107.7040) - (40.2800, 107.7200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[27]
+	bbox = (40.3440, 58.8240) - (40.3700, 58.8620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[4\][15]
+	bbox = (41.1660, 168.0820) - (41.1920, 168.1200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (41.2660, 169.9020) - (41.3040, 169.9280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_112__leaf_clk
+	bbox = (42.7760, 144.0720) - (42.8020, 144.1100) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_48__leaf_clk
+	bbox = (44.3920, 49.5920) - (44.4400, 49.6080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (44.7600, 46.3440) - (44.7860, 46.3820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.memwb_result[0]
+	bbox = (45.3260, 55.5060) - (45.3520, 55.5440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_14705_
+	bbox = (46.1580, 49.5440) - (46.1840, 49.5820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4460, 90.2320) - (50.4720, 90.2480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4560, 90.1840) - (50.4820, 90.2320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16589_ net:_16591_
+	bbox = (50.4560, 90.2320) - (50.4720, 90.2480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24596_
+	bbox = (51.8000, 49.0960) - (51.8260, 49.1340) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[16]
+	bbox = (52.8240, 81.7840) - (52.8400, 81.8000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[16]
+	bbox = (52.8240, 81.8000) - (52.8500, 81.8480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3680) - (53.4160, 53.3840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_11121_ net:u_core.ifid_instr[17]
+	bbox = (53.4000, 53.3680) - (53.4260, 53.3840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[20]
+	bbox = (55.1280, 81.0320) - (55.1540, 81.0700) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_12930_
+	bbox = (59.8640, 52.8080) - (59.8900, 52.8460) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[23]
+	bbox = (59.8640, 54.0240) - (59.8900, 54.0620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26521_ net:u_core.rf\[3\][7]
+	bbox = (60.3020, 63.1760) - (60.3280, 63.2240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (60.3660, 63.5060) - (60.3920, 63.5440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26521_ net:u_core.ifid_instr[9]
+	bbox = (60.3760, 63.1860) - (60.4020, 63.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26521_ net:u_core.ifid_instr[9]
+	bbox = (60.3760, 63.1860) - (60.4020, 63.2240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26013_
+	bbox = (60.6480, 85.5600) - (60.6960, 85.5760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (60.9520, 51.7200) - (60.9780, 51.7580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26063_
+	bbox = (61.1980, 149.8960) - (61.2240, 149.9440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26063_
+	bbox = (61.2080, 150.0240) - (61.2340, 150.0720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (61.5280, 63.3040) - (61.5440, 63.3520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10677_
+	bbox = (62.2480, 151.5440) - (62.2960, 151.5600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4140, 82.4240) - (62.4400, 82.4400) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4240, 82.4240) - (62.4400, 82.4400) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25965_ net:_25979_
+	bbox = (62.4240, 82.4240) - (62.4400, 82.4500) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15047_ net:u_core.ifid_instr[11]
+	bbox = (62.8980, 51.8220) - (62.9260, 51.8260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15047_ net:u_core.ifid_instr[11]
+	bbox = (62.8980, 51.8220) - (62.9900, 51.8260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15047_ net:u_core.ifid_instr[11]
+	bbox = (62.9620, 51.8220) - (62.9900, 51.8260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09778_
+	bbox = (64.5360, 54.1520) - (64.5620, 54.1900) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_imm[4]
+	bbox = (67.4160, 133.5760) - (67.4420, 133.6140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26073_
+	bbox = (68.0560, 126.2260) - (68.0820, 126.2640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16495_
+	bbox = (68.3920, 87.0320) - (68.4400, 87.0480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_lui
+	bbox = (68.6480, 139.4480) - (68.6960, 139.4640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26013_
+	bbox = (68.7120, 82.3500) - (68.7500, 82.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10567_
+	bbox = (69.3260, 126.6640) - (69.3520, 126.7120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_10567_
+	bbox = (69.3260, 126.6640) - (69.3520, 126.7340) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25975_
+	bbox = (69.4540, 82.6100) - (69.4800, 82.6480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26100_
+	bbox = (69.4540, 127.7620) - (69.4800, 127.8000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_src_imm
+	bbox = (69.6560, 130.7700) - (69.6820, 130.8080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_imm[12]
+	bbox = (69.8380, 132.3920) - (69.8640, 132.4300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25985_
+	bbox = (70.2480, 81.7840) - (70.2960, 81.8000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16481_ net:_16760_
+	bbox = (70.6060, 85.5120) - (70.6320, 85.5600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16481_ net:_16760_
+	bbox = (70.6160, 84.8400) - (70.6420, 84.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_16482_
+	bbox = (71.0000, 84.5620) - (71.0260, 84.6000) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25933_
+	bbox = (71.0800, 111.4700) - (71.1180, 111.4960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24625_
+	bbox = (71.4480, 127.9120) - (71.4740, 127.9500) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25904_
+	bbox = (72.1420, 112.3380) - (72.1680, 112.3760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_17096_
+	bbox = (72.3340, 108.8080) - (72.3600, 108.8560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25003_
+	bbox = (78.9360, 79.6880) - (78.9520, 79.7360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25003_
+	bbox = (78.9360, 79.6880) - (78.9620, 79.7360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26063_ net:u_core.exmem_alu[28]
+	bbox = (79.0000, 139.1860) - (79.0260, 139.1920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[28] net:u_core.idex_pc[1]
+	bbox = (79.0160, 139.3100) - (79.0540, 139.3360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[28] net:u_core.idex_pc[1]
+	bbox = (79.0260, 139.3100) - (79.0540, 139.3360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24724_
+	bbox = (79.4000, 80.9520) - (79.4480, 80.9680) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24095_
+	bbox = (80.2700, 60.4980) - (80.2960, 60.5360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26067_
+	bbox = (81.4320, 89.2340) - (81.4580, 89.2720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_111__leaf_clk
+	bbox = (82.8940, 143.8800) - (82.9200, 143.9180) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22336_
+	bbox = (83.4160, 81.0960) - (83.4420, 81.1340) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[1]
+	bbox = (83.5440, 80.0080) - (83.5700, 80.0460) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[0]
+	bbox = (86.0940, 80.8500) - (86.1200, 80.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25037_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.8400) - (86.4240, 70.8560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25037_ net:u_core.ifid_instr[17]
+	bbox = (86.3760, 70.8400) - (86.4240, 70.8660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6060, 98.5680) - (86.6320, 98.6160) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6060, 98.5680) - (86.6320, 98.6380) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26001_
+	bbox = (86.6160, 98.5520) - (86.6320, 98.5680) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25992_
+	bbox = (86.6960, 98.7440) - (86.7440, 98.7600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25992_
+	bbox = (86.7060, 98.7440) - (86.7340, 98.7600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26004_
+	bbox = (86.9260, 98.6740) - (86.9520, 98.7120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26004_ net:_26017_
+	bbox = (87.0000, 98.6740) - (87.0260, 98.7020) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26004_ net:_26017_
+	bbox = (87.0000, 98.6740) - (87.0260, 98.7120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26001_ net:npu_c_wdata[25]
+	bbox = (87.5760, 98.6640) - (87.6020, 98.7120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25923_
+	bbox = (87.8480, 140.7920) - (87.8960, 140.8080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09980_
+	bbox = (87.9600, 132.3600) - (87.9860, 132.4080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9]
+	bbox = (88.2060, 81.9280) - (88.2320, 81.9660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25689_
+	bbox = (88.2160, 111.7620) - (88.2420, 111.8320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25689_
+	bbox = (88.2160, 111.7840) - (88.2420, 111.8320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09980_
+	bbox = (88.2160, 126.2260) - (88.2420, 126.2640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_18728_
+	bbox = (88.4620, 108.7540) - (88.4880, 108.7920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_22391_
+	bbox = (89.2940, 86.7920) - (89.3200, 86.8400) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25839_
+	bbox = (90.9580, 133.3300) - (90.9840, 133.3680) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[7] net:u_npu.b_ptr[8]
+	bbox = (92.4300, 175.1760) - (92.4560, 175.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[7] net:u_npu.b_ptr[8]
+	bbox = (92.4300, 175.1860) - (92.4560, 175.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[7] net:u_npu.b_ptr[8]
+	bbox = (92.4560, 175.1500) - (92.5040, 175.1760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[7] net:u_npu.b_ptr[8]
+	bbox = (92.4660, 175.1500) - (92.4940, 175.1760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_209__leaf_clk
+	bbox = (92.5580, 148.6260) - (92.5840, 148.6640) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_213__leaf_clk
+	bbox = (93.1060, 160.9520) - (93.1440, 160.9780) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[1]
+	bbox = (94.8080, 60.6800) - (94.8340, 60.7180) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24724_
+	bbox = (95.1180, 166.9300) - (95.1440, 166.9680) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_auipc
+	bbox = (95.1920, 131.7200) - (95.2180, 131.7580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24724_
+	bbox = (95.1920, 166.9200) - (95.2180, 166.9580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[2]
+	bbox = (96.0780, 171.4740) - (96.1040, 171.5120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_jalr
+	bbox = (96.1780, 132.6000) - (96.2160, 132.6260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_jalr
+	bbox = (96.2060, 134.0880) - (96.2320, 134.1260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26065_ net:u_core.idex_is_jalr
+	bbox = (96.2960, 132.6540) - (96.3440, 132.6800) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26065_ net:u_core.idex_is_jalr
+	bbox = (96.3060, 132.6540) - (96.3340, 132.6800) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_jalr
+	bbox = (97.0640, 127.6720) - (97.1120, 127.6880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26118_
+	bbox = (98.2640, 133.9920) - (98.2900, 134.0300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.7280, 175.2780) - (98.7760, 175.3040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[18]
+	bbox = (98.8560, 173.9340) - (98.9040, 173.9600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[18]
+	bbox = (98.8560, 173.9440) - (98.9040, 173.9600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0080) - (98.9040, 174.0240) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0720) - (98.9040, 174.0880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0720) - (98.9040, 174.0980) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8560, 174.7020) - (98.9040, 174.7280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[28]
+	bbox = (98.8560, 174.7120) - (98.9040, 174.7280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2780) - (98.9040, 175.3040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2880) - (98.9040, 175.3040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[15] net:u_npu.b_ptr[1]
+	bbox = (98.8560, 175.2880) - (98.9040, 175.3140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[6] net:u_npu.b_ptr[18]
+	bbox = (98.9040, 173.8960) - (98.9300, 173.9440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[6] net:u_npu.b_ptr[18]
+	bbox = (98.9040, 173.9060) - (98.9300, 173.9340) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[6] net:u_npu.b_ptr[12]
+	bbox = (98.9040, 173.9600) - (98.9300, 174.0080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[6] net:u_npu.b_ptr[8]
+	bbox = (98.9040, 174.0240) - (98.9300, 174.0720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9040, 174.0880) - (98.9300, 174.1360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9040, 174.0980) - (98.9300, 174.1260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9040, 174.1260) - (98.9200, 174.1520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a_ptr[24] net:u_npu.a_ptr[6]
+	bbox = (98.9040, 174.1360) - (98.9200, 174.1520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_02919_
+	bbox = (99.4320, 94.9040) - (99.4800, 94.9200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25805_ net:_25820_
+	bbox = (100.1740, 153.6080) - (100.2000, 153.6560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25805_ net:_25820_
+	bbox = (100.2000, 153.6560) - (100.2480, 153.6820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_25805_ net:_25820_
+	bbox = (100.2100, 153.6560) - (100.2380, 153.6820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[0]
+	bbox = (100.5840, 64.1200) - (100.6320, 64.1360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_04487_
+	bbox = (101.7200, 25.7360) - (101.7460, 25.7740) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15597_ net:_20741_
+	bbox = (101.9120, 139.1760) - (101.9380, 139.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26057_
+	bbox = (105.3680, 126.8560) - (105.3940, 126.8940) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_20166_ net:_20176_
+	bbox = (106.6380, 132.4560) - (106.6640, 132.5040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_20166_ net:_20176_
+	bbox = (106.6480, 132.4560) - (106.6640, 132.5040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_20166_ net:_20176_
+	bbox = (106.6480, 132.4560) - (106.6740, 132.5040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5440, 174.8400) - (107.5600, 174.8560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5440, 174.8400) - (107.5700, 174.8560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5600, 174.8400) - (107.6080, 174.8660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5600, 175.1600) - (107.6080, 175.1760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5600, 175.1600) - (107.6080, 175.1860) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[13] net:u_npu.b_ptr[4]
+	bbox = (107.5700, 174.8400) - (107.5980, 174.8660) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5700, 175.1600) - (107.5980, 175.1760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[15]
+	bbox = (107.5700, 175.1600) - (107.5980, 175.1860) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[17]
+	bbox = (107.5980, 175.0480) - (107.6240, 175.0960) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_we net:u_npu.b_ptr[17]
+	bbox = (107.6080, 175.0960) - (107.6240, 175.1120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_core.idex_is_mul
+	bbox = (107.9920, 139.3460) - (108.0180, 139.3840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24697_
+	bbox = (108.9520, 24.7220) - (108.9780, 24.7600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_19986_
+	bbox = (109.2980, 136.3660) - (109.3360, 136.3920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15631_
+	bbox = (110.1200, 154.1680) - (110.1680, 154.1840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_26030_
+	bbox = (110.2960, 135.6880) - (110.3220, 135.7260) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15627_ net:_15631_
+	bbox = (110.6160, 154.0560) - (110.6420, 154.1040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_23095_
+	bbox = (112.1420, 70.0240) - (112.1680, 70.0620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_18139_
+	bbox = (113.0480, 159.6240) - (113.0740, 159.6620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24840_
+	bbox = (114.7280, 94.8400) - (114.7760, 94.8560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3420, 87.9440) - (115.3680, 87.9920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3420, 87.9540) - (115.3680, 87.9820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3520, 87.9440) - (115.3680, 87.9920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3520, 87.9440) - (115.3780, 87.9920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0] net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[1]
+	bbox = (115.3520, 87.9540) - (115.3680, 87.9820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[1\].u_pe.b_o[0]
+	bbox = (115.4160, 87.9440) - (115.4420, 87.9820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[6]
+	bbox = (115.5440, 89.5440) - (115.5700, 89.5820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[2]
+	bbox = (117.2720, 65.2240) - (117.2980, 65.2620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[6]
+	bbox = (117.2720, 92.3700) - (117.2980, 92.4080) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[6]
+	bbox = (117.3260, 92.7440) - (117.3520, 92.7820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.out8
+	bbox = (118.2480, 73.3360) - (118.2960, 73.3520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.a_o[0]
+	bbox = (118.5520, 28.7440) - (118.5780, 28.7820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[3]
+	bbox = (119.9600, 85.1920) - (119.9860, 85.2300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[1]
+	bbox = (120.5900, 65.2660) - (120.6160, 65.3360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[1]
+	bbox = (120.6000, 65.3360) - (120.6160, 65.3520) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_19672_
+	bbox = (121.5500, 131.8480) - (121.5760, 131.8860) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15608_
+	bbox = (122.6100, 125.8160) - (122.6480, 125.8420) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_18612_
+	bbox = (124.4400, 147.5280) - (124.4660, 147.5760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (125.7360, 82.1580) - (125.7840, 82.1840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_rdata[8]
+	bbox = (125.7360, 82.1680) - (125.7840, 82.1840) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2320) - (125.8000, 82.2480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2320) - (125.8000, 82.2580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2860) - (125.8000, 82.3120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.7840, 82.2960) - (125.8000, 82.3120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[9] net:dmem_wdata[11]
+	bbox = (125.8000, 82.2960) - (125.8480, 82.3220) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_02808_ net:imem_rdata[21]
+	bbox = (126.7440, 86.6640) - (126.7700, 86.7120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15619_
+	bbox = (128.5260, 135.4740) - (128.5520, 135.5120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_02749_ net:u_npu.ROW\[3\].COL\[0\].u_pe.a_o[2]
+	bbox = (131.3520, 85.5120) - (131.3780, 85.5600) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_24683_
+	bbox = (131.4960, 85.4320) - (131.5440, 85.4480) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15616_
+	bbox = (132.3660, 121.6820) - (132.3920, 121.7200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_02657_
+	bbox = (134.3120, 87.9280) - (134.3600, 87.9440) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[4]
+	bbox = (136.7280, 89.5440) - (136.7540, 89.5820) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15608_
+	bbox = (136.8560, 137.8740) - (136.8820, 137.9120) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[3]
+	bbox = (136.9740, 88.5840) - (137.0000, 88.6220) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[2\].COL\[0\].u_pe.b_o[3]
+	bbox = (136.9840, 87.1760) - (137.0100, 87.2140) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_15479_
+	bbox = (139.9180, 112.3920) - (139.9440, 112.4300) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09255_ net:imem_rdata[18]
+	bbox = (146.9040, 86.9840) - (146.9300, 87.0320) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09255_ net:imem_rdata[18]
+	bbox = (146.9040, 86.9940) - (146.9300, 87.0220) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:imem_rdata[2] net:imem_rdata[31]
+	bbox = (146.9200, 88.4300) - (146.9680, 88.4560) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:imem_rdata[2]
+	bbox = (146.9840, 88.3760) - (147.0220, 88.4020) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_b_rdata[0]
+	bbox = (149.9120, 86.4720) - (149.9380, 86.5100) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09241_ net:dmem_wdata[27]
+	bbox = (152.5900, 84.4240) - (152.6160, 84.4720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09241_ net:_09270_
+	bbox = (152.7440, 85.6780) - (152.7920, 85.7040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b2_d2[3]
+	bbox = (158.4880, 51.7200) - (158.5140, 51.7580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_b_rdata[4]
+	bbox = (160.2060, 96.1360) - (160.2320, 96.1740) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09445_
+	bbox = (163.1860, 90.8620) - (163.2240, 90.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09445_
+	bbox = (163.2140, 90.8340) - (163.2400, 90.8720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09445_
+	bbox = (163.2240, 90.8720) - (163.2400, 90.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_09445_
+	bbox = (163.2240, 90.8720) - (163.2500, 90.8880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_addr[6] net:u_npu.cfg_c[21]
+	bbox = (166.1580, 101.3040) - (166.1840, 101.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:npu_c_addr[6] net:u_npu.cfg_c[21]
+	bbox = (166.1680, 101.3040) - (166.1840, 101.3200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_wdata[12]
+	bbox = (166.9520, 81.9120) - (167.0000, 81.9280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[7] net:dmem_wdata[12]
+	bbox = (166.9620, 81.9120) - (166.9900, 81.9280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1020) - (167.0640, 85.1280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[30] net:dmem_wstrb[2]
+	bbox = (167.0160, 85.1120) - (167.0640, 85.1280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[2\].u_pe.a_o[4]
+	bbox = (167.1280, 157.1280) - (167.1540, 157.1760) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[3\].COL\[2\].u_pe.a_o[4]
+	bbox = (167.1920, 156.6800) - (167.2180, 156.7280) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.b1_d1[0]
+	bbox = (167.3200, 80.5200) - (167.3460, 80.5580) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_191__leaf_clk
+	bbox = (167.3840, 84.9360) - (167.4100, 84.9740) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[3]
+	bbox = (167.5120, 80.0720) - (167.5380, 80.1200) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_08734_
+	bbox = (168.0780, 77.8960) - (168.1040, 77.9340) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[6]
+	bbox = (170.1360, 62.3760) - (170.1520, 62.3920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[6]
+	bbox = (170.1360, 62.3760) - (170.1620, 62.3920) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3520, 79.6340) - (171.3780, 79.7040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3520, 79.6560) - (171.3780, 79.7040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3520, 79.6880) - (171.3680, 79.7040) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3680, 79.6620) - (171.4060, 79.6880) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_ net:_01238_
+	bbox = (171.3680, 79.7360) - (171.4160, 79.7620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_ net:_01238_
+	bbox = (171.3780, 79.7360) - (171.4060, 79.7620) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:_01233_ net:_01238_
+	bbox = (171.4160, 79.6880) - (171.4420, 79.7360) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:clknet_8_64__leaf_clk
+	bbox = (9.3680, 87.1120) - (9.3840, 87.1600) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (11.3780, 64.7500) - (11.4160, 64.7760) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (11.5440, 106.3760) - (11.5600, 106.4240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_24599_
+	bbox = (11.5440, 107.0800) - (11.5600, 107.1280) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[9]
+	bbox = (12.8400, 139.2560) - (12.8780, 139.2820) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (16.0400, 55.4700) - (16.0780, 55.4960) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[17]
+	bbox = (19.7620, 77.3680) - (19.8000, 77.3940) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15]
+	bbox = (19.9280, 61.3200) - (19.9440, 61.3680) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12012_ net:u_core.ifid_instr[17]
+	bbox = (21.3520, 157.2300) - (21.4000, 157.2560) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_10417_
+	bbox = (24.7280, 111.9440) - (24.7440, 111.9920) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15]
+	bbox = (26.1360, 128.5840) - (26.1520, 128.6320) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_14704_
+	bbox = (31.7300, 147.8320) - (31.7680, 147.8580) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[16]
+	bbox = (32.4880, 126.3920) - (32.5260, 126.4180) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[19]
+	bbox = (33.0480, 114.9520) - (33.0640, 115.0000) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24596_
+	bbox = (39.5280, 59.4380) - (39.5760, 59.4640) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24596_
+	bbox = (39.5280, 59.4480) - (39.5760, 59.4640) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24596_
+	bbox = (39.5280, 59.4480) - (39.5760, 59.4740) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24596_
+	bbox = (39.5380, 59.4380) - (39.5760, 59.4640) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_13245_ net:_24596_
+	bbox = (39.5380, 59.4480) - (39.5760, 59.4640) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25725_
+	bbox = (51.9540, 101.0480) - (51.9920, 101.0740) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12906_
+	bbox = (52.5300, 81.8380) - (52.5680, 81.8640) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[10]
+	bbox = (52.6480, 81.7840) - (52.6960, 81.8100) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25720_
+	bbox = (52.7600, 103.1860) - (52.7860, 103.2240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[16]
+	bbox = (52.8240, 81.7740) - (52.8400, 81.8000) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[16]
+	bbox = (52.8240, 81.7840) - (52.8400, 81.8000) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_12906_ net:u_core.ifid_instr[16]
+	bbox = (52.8240, 81.7840) - (52.8400, 81.8100) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_22403_
+	bbox = (58.5360, 82.7980) - (58.5740, 82.8240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_26063_
+	bbox = (67.3520, 131.3360) - (67.3680, 131.3840) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_24724_
+	bbox = (75.1120, 76.5360) - (75.1600, 76.5620) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_22336_
+	bbox = (78.7700, 80.7600) - (78.8080, 80.7860) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.exmem_alu[1]
+	bbox = (81.8960, 80.0460) - (81.9440, 80.0720) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_22438_
+	bbox = (84.5840, 82.4880) - (84.6220, 82.5140) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[3]
+	bbox = (86.2320, 65.4800) - (86.2480, 65.5280) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:clknet_8_192__leaf_clk
+	bbox = (86.2960, 90.3120) - (86.3120, 90.3600) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25992_
+	bbox = (86.6960, 98.7340) - (86.7440, 98.7600) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25992_
+	bbox = (86.6960, 98.7440) - (86.7440, 98.7600) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[19]
+	bbox = (92.7120, 175.2240) - (92.7500, 175.2500) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7020, 175.3140) - (98.7280, 175.3420) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7020, 175.3140) - (98.7280, 175.3520) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7760, 175.3140) - (98.8020, 175.3420) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[16] net:u_npu.b_ptr[1]
+	bbox = (98.7760, 175.3140) - (98.8020, 175.3520) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_18960_ net:_19678_
+	bbox = (98.8560, 148.0140) - (98.9040, 148.0400) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_18960_ net:_19678_
+	bbox = (98.8560, 148.0240) - (98.9040, 148.0400) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_18960_ net:_19678_
+	bbox = (98.8560, 148.0240) - (98.9040, 148.0500) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 173.9980) - (98.9040, 174.0240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[12] net:u_npu.b_ptr[8]
+	bbox = (98.8560, 174.0080) - (98.9040, 174.0240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.b_ptr[19]
+	bbox = (98.8660, 175.2240) - (98.9040, 175.2500) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (100.0080, 153.5920) - (100.0560, 153.6080) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[0]
+	bbox = (105.1920, 61.1760) - (105.2300, 61.2020) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_24661_
+	bbox = (106.6000, 58.4780) - (106.6380, 58.5040) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_15618_
+	bbox = (113.0640, 115.5120) - (113.1120, 115.5380) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.cfg_ctrl[4]
+	bbox = (119.0640, 67.4640) - (119.0800, 67.5120) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_15616_
+	bbox = (121.2660, 123.4480) - (121.3040, 123.4740) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_15616_
+	bbox = (123.1760, 123.4480) - (123.2240, 123.4740) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_25729_
+	bbox = (124.7600, 153.2880) - (124.7760, 153.3360) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_rdata[8] net:dmem_wdata[11]
+	bbox = (125.9280, 82.2960) - (125.9760, 82.3220) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_23438_
+	bbox = (126.8880, 58.6060) - (126.9260, 58.6320) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[1]
+	bbox = (138.7380, 84.9200) - (138.7760, 84.9460) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_15608_
+	bbox = (140.6960, 152.3920) - (140.7120, 152.4400) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:imem_rdata[18] net:imem_rdata[1]
+	bbox = (146.8560, 86.9580) - (146.9040, 86.9840) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:imem_rdata[18] net:imem_rdata[21]
+	bbox = (146.8660, 87.0320) - (146.8940, 87.0580) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:imem_rdata[18] net:imem_rdata[21]
+	bbox = (146.8660, 87.0320) - (146.9040, 87.0580) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[24] net:dmem_wdata[27]
+	bbox = (152.6160, 84.3980) - (152.6640, 84.4240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[24] net:dmem_wdata[27]
+	bbox = (152.6160, 84.4080) - (152.6640, 84.4240) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[24] net:dmem_wdata[27]
+	bbox = (152.6160, 84.4080) - (152.6640, 84.4340) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[27] net:dmem_wdata[30]
+	bbox = (152.6160, 84.4720) - (152.6640, 84.4980) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[8] net:dmem_wstrb[2]
+	bbox = (167.0260, 85.1020) - (167.0640, 85.1280) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[9] net:dmem_wstrb[2]
+	bbox = (167.1440, 85.1660) - (167.1920, 85.1920) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:dmem_wdata[9] net:dmem_wstrb[2]
+	bbox = (167.1920, 85.1920) - (167.2180, 85.2400) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[6]
+	bbox = (170.1360, 62.3540) - (170.1520, 62.3920) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_npu.ROW\[0\].COL\[0\].u_pe.a_o[6]
+	bbox = (170.1360, 62.3760) - (170.1520, 62.3920) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3520, 79.6880) - (171.3680, 79.7040) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3520, 79.6980) - (171.3680, 79.7040) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.3680, 79.6620) - (171.4160, 79.6880) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.4160, 79.6720) - (171.4320, 79.6880) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:_01233_
+	bbox = (171.4320, 79.6720) - (171.4800, 79.6980) on Layer MINT3
+violation type: Metal Spacing
+	srcs: net:u_core.rf\[22\][22]
+	bbox = (16.4620, 17.4160) - (16.4880, 17.4640) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[15]
+	bbox = (26.1360, 132.5520) - (26.1620, 132.6000) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:clknet_8_72__leaf_clk
+	bbox = (26.7120, 89.6180) - (26.7380, 89.6560) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_24594_
+	bbox = (31.6300, 45.0000) - (31.6560, 45.0380) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_24589_
+	bbox = (32.0880, 114.3120) - (32.1140, 114.3500) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[16]
+	bbox = (32.5360, 129.6080) - (32.5620, 129.6460) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:u_core.ifid_instr[22]
+	bbox = (35.6620, 19.3460) - (35.6880, 19.3840) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25814_
+	bbox = (68.4400, 133.3840) - (68.4660, 133.4320) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25814_
+	bbox = (68.4400, 133.3840) - (68.4660, 133.4540) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_18960_ net:_19678_
+	bbox = (98.8560, 148.0240) - (98.9040, 148.0400) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_18960_ net:_19678_
+	bbox = (98.8660, 148.0240) - (98.8940, 148.0400) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (100.0080, 153.5820) - (100.0560, 153.6080) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (100.0080, 153.5920) - (100.0560, 153.6080) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (100.0180, 153.5820) - (100.0460, 153.6080) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25688_
+	bbox = (100.0180, 153.5920) - (100.0460, 153.6080) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25037_
+	bbox = (107.8640, 106.3760) - (107.8800, 106.4240) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_25037_
+	bbox = (107.8640, 106.3760) - (107.8900, 106.4240) on Layer MINT4
+violation type: Metal Spacing
+	srcs: net:_01233_ net:_01240_
+	bbox = (171.3040, 79.6620) - (171.3520, 79.6880) on Layer MINT4
+violation type: Cut Spacing
+	srcs: net:_13245_
+	bbox = (39.5380, 59.5020) - (39.5660, 59.5060) on Layer VINT2

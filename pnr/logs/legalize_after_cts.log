@@ -1,0 +1,72 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+removed empty net zero_
+=== failing instances ===
+_31636_ NOR2_X1/A1 (141056,153600) MX PLACED
+_31637_ AOI21_X1/A1 (140288,153600) MX PLACED
+_31638_ INV_X1/I (155520,261120) MX PLACED
+_31639_ OR2_X1/A1 (156672,262656) R0 PLACED
+_31640_ NAND2_X1/A1 (156160,262656) R0 PLACED
+_31642_ NOR2_X1/A1 (161792,265728) R0 PLACED
+_31645_ NAND3_X1/A1 (162176,268800) R0 PLACED
+_31646_ INV_X1/I (162944,268800) R0 PLACED
+_31647_ AOI21_X1/A1 (161408,268800) R0 PLACED
+_31648_ OAI21_X1/A1 (163328,270336) MX PLACED
+_31650_ OAI21_X1/A1 (210560,268800) R0 PLACED
+_31665_ NOR3_X1/A1 (239872,256512) R0 PLACED
+_31666_ OAI22_X1/A1 (212608,258048) MX PLACED
+_31667_ NOR4_X1/A1 (213504,258048) MX PLACED
+_31669_ AND3_X1/A1 (274432,297984) MX PLACED
+_31672_ OR2_X1/A1 (312320,310272) MX PLACED
+_31673_ NAND2_X1/A1 (310400,304128) MX PLACED
+_31680_ NAND3_X1/A1 (266368,279552) MX PLACED
+_31687_ NAND4_X1/A1 (272640,282624) MX PLACED
+_31688_ AOI22_X1/A1 (270592,282624) MX PLACED
+_31710_ NOR3_X1/A1 (285696,282624) MX PLACED
+_31734_ AND2_X1/A2 (297600,290304) R0 PLACED
+_31758_ AND3_X1/A1 (323072,296448) R0 PLACED
+_31765_ AOI22_X1/A1 (322816,284160) R0 PLACED
+_31822_ AND2_X1/A2 (109568,273408) MX PLACED
+_31856_ OAI22_X1/A1 (210176,253440) R0 PLACED
+_31877_ NAND4_X1/A1 (273792,274944) R0 PLACED
+_32212_ OR3_X1/A1 (163072,259584) R0 PLACED
+_32620_ OR3_X1/A1 (242688,258048) MX PLACED
+_33426_ OR4_X1/A1 (225280,245760) MX PLACED
+_33465_ NOR4_X1/A1 (235008,253440) R0 PLACED
+_34860_ AND4_X1/A1 (219776,138240) MX PLACED
+_34862_ AND4_X1/A1 (225920,139776) R0 PLACED
+_35399_ OR4_X1/A1 (215552,115200) R0 PLACED
+_60867_ DFFRNQ_X1/D (325504,250368) R0 PLACED
+_60872_ DFFRNQ_X1/D (336768,251904) MX PLACED
+clkload2 INV_X2/I (30720,39936) MX PLACED
+clkload5 INV_X2/I (27392,75264) R0 PLACED
+clkload18 CLKBUF_X4/I (54528,113664) MX PLACED
+clkload20 CLKBUF_X4/I (66816,124416) R0 PLACED
+Error: not in CTS db
+=== check_placement BEFORE ===
+
+[INFO DPL-0006] Core area: 29199.83 um^2, Instances area: 11992.79 um^2, Utilization: 41.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                   34733
+Diamond Move Success:          34733 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          180277.9 u
+legalized HPWL         180277.9 u
+delta HPWL                    0 %
+
+=== check_placement AFTER ===
+

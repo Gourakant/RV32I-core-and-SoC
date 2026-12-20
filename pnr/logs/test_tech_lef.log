@@ -1,0 +1,7 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: pnr/tech/NanGate_15nm_OCL.tech.experimental.lef, created 14 layers, 5 vias
+[INFO ODB-0227] LEF file: 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/back_end/lef/NanGate_15nm_OCL.macro.lef, created 76 library cells
+===== EXPERIMENTAL TECHNOLOGY LEF LOADED SUCCESSFULLY =====

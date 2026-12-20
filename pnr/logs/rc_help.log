@@ -1,0 +1,16 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== SET WIRE RC =====
+set_wire_rc [-clock] [-signal] [-data] [-layers layers] [-layer layer]
+   [-h_resistance h_res] [-h_capacitance h_cap] [-v_resistance v_res]
+   [-v_capacitance v_cap] [-resistance res] [-capacitance cap] [-corner corner] 
+
+===== ESTIMATE PARASITICS =====
+estimate_parasitics -placement|-global_routing [-spef_file filename] 
+
+===== REPORT CLOCK SKEW =====
+report_clock_skew [-setup|-hold] [-clocks clocks] [-scenes scenes]
+   [-include_internal_latency] [-digits digits] 

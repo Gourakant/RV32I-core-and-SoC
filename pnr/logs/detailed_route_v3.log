@@ -1,0 +1,10 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD LIBRARY =====
+
+===== LOAD GLOBAL-ROUTED DATABASE =====
+[ERROR ORD-0007] pnr/results/rv32_npu_core_global_routed_v3.odb does not exist.
+Error: detailed_route_v3.tcl, 14 ORD-0007

@@ -1,0 +1,374 @@
+======================================================
+          RTL TO GDSII - COMPLETE RESULTS
+======================================================
+
+========== 1. SYNTHESIS RESULTS ==========
+566:6.6. Executing CHECK pass (checking for obvious problems).
+567:Checking module rv32_npu_core...
+1750:Checking read port `\u_core.rf'[0] in module `\rv32_npu_core': merging output FF to cell.
+1784:Checking read port `\u_core.rf'[1] in module `\rv32_npu_core': merging output FF to cell.
+1818:Checking read port `\u_core.rf'[2] in module `\rv32_npu_core': merging output FF to cell.
+2363:6.25. Executing CHECK pass (checking for obvious problems).
+2364:Checking module rv32_npu_core...
+2436:ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+2442:ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+2485:11. Executing CHECK pass (checking for obvious problems).
+2486:Checking module rv32_npu_core...
+2529:   Chip area for module '\rv32_npu_core': 11745.214464
+
+========== 2. FLOORPLAN RESULTS ==========
+13:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+18:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+22:===== 7. INITIALIZE FLOORPLAN =====
+23:[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+24:[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.048, 2.304).
+28:[INFO IFP-0102] Core area:                        29199.827 um^2
+29:[INFO IFP-0103] Total instances area:             11745.214 um^2
+30:[INFO IFP-0104] Effective utilization:                0.402
+31:[INFO IFP-0105] Number of instances:                  34221
+36:Design area 11745 um^2 40% utilization.
+38:===== 10. SAVE FLOORPLAN DATABASE =====
+40:===== 11. EXPORT FLOORPLAN DEF =====
+42:===== FLOORPLAN SCRIPT COMPLETED =====
+
+========== 3. PLACEMENT RESULTS ==========
+9:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+22:[INFO PPL-0012] I/O nets HPWL: 33730.75 um.
+24:===== 5. GLOBAL PLACEMENT =====
+29:[INFO GPL-0036] Movable instances area:      11745.214 um^2
+30:[INFO GPL-0037] Total instances area:        11745.214 um^2
+31:[INFO GPL-0035] Pin density area adjust:      1830.333 um^2
+33:[INFO GPL-0006] Number of instances:             34221
+34:[INFO GPL-0007] Movable instances:               34221
+35:[INFO GPL-0008] Fixed instances:                     0
+36:[INFO GPL-0009] Dummy instances:                     0
+44:[INFO GPL-0017] Fixed instances area:            0.000 um^2
+45:[INFO GPL-0018] Movable instances area:      13575.547 um^2
+46:[INFO GPL-0019] Utilization:                    46.492 %
+48:[INFO GPL-0021] Large instances area:            0.000 um^2
+49:[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+52:[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00048931 HPWL: 291410080
+53:[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00071839 HPWL: 176975453
+54:[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00081954 HPWL: 175915285
+55:[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00062323 HPWL: 175431037
+56:[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00091953 HPWL: 174567177
+57:[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00056000 HPWL: 173723186
+58:[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00060324 HPWL: 172409803
+59:[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00071215 HPWL: 171309716
+60:[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00037579 HPWL: 169849192
+61:[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00077313 HPWL: 168895921
+62:[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00040240 HPWL: 167952868
+63:[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00040992 HPWL: 167300134
+64:[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00024237 HPWL: 166578486
+65:[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00030403 HPWL: 166234369
+66:[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00015153 HPWL: 164630573
+67:[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00017905 HPWL: 164599575
+68:[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00017996 HPWL: 164459432
+69:[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00021556 HPWL: 164467100
+70:[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00017081 HPWL: 164370720
+71:[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00019077 HPWL: 164356735
+73:[WARNING GPL-0302] Target density 0.4000 is too low for the available free area.
+74:Automatically adjusting to uniform density 0.4700.
+75:[INFO GPL-0023] Placement target density:       0.4700
+83:[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+84:[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+85:Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+135:[INFO GPL-1001] Global placement finished at iteration 452
+136:[INFO GPL-1002] Placed Cell Area            13575.5471
+138:[INFO GPL-1004] Minimum Feasible Density        0.4700 (cell_area / free_area)
+143:[INFO GPL-1014] Final placement area: 13575.55 (+0.00%)
+145:===== 6. DETAILED PLACEMENT =====
+146:[INFO DPL-0006] Core area: 29199.83 um^2, Instances area: 11745.21 um^2, Utilization: 40.2%
+147:[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+156:Total Placement Failures:          0
+158:Placement Analysis
+160:total displacement      14957.8 u
+161:average displacement        0.4 u
+162:max displacement            1.5 u
+163:original HPWL          160478.5 u
+164:legalized HPWL         174037.4 u
+165:delta HPWL                    8 %
+168:===== 7. CHECK PLACEMENT =====
+171:Design area 11745 um^2 40% utilization.
+173:===== 9. SAVE PLACED DATABASE =====
+175:===== 10. EXPORT PLACED DEF =====
+177:===== PLACEMENT SCRIPT COMPLETED =====
+
+========== 4. CLOCK TREE SYNTHESIS (CTS) ==========
+9:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+14:[WARNING EST-0010] Clock horizontal wire resistance is 0.
+15:[WARNING EST-0011] Clock vertical wire resistance is 0.
+16:[WARNING EST-0012] Clock horizontal wire capacitance is 0.
+17:[WARNING EST-0013] Clock vertical wire capacitance is 0.
+19:===== 5. PERFORM CLOCK TREE SYNTHESIS =====
+20:[WARNING CTS-0104] Clock wire resistance/capacitance values are zero.
+22:[INFO CTS-0050] Root buffer is CLKBUF_X1.
+23:[INFO CTS-0051] Sink buffer is CLKBUF_X1.
+24:[INFO CTS-0052] The following clock buffers will be used for CTS:
+31:[INFO CTS-0049] Characterization buffer is CLKBUF_X16.
+33:[INFO CTS-0010]  Clock net "clk" has 2495 sinks.
+34:[INFO CTS-0008] TritonCTS found 1 clock nets.
+35:[INFO CTS-0097] Characterization used 6 buffer(s) types.
+38:[INFO CTS-0028]  Total number of sinks: 2495.
+47:    Sinks per sub-region: 1248
+52:    Sinks per sub-region: 624
+57:    Sinks per sub-region: 312
+62:    Sinks per sub-region: 156
+67:    Sinks per sub-region: 78
+72:    Sinks per sub-region: 39
+77:    Sinks per sub-region: 20
+82:    Sinks per sub-region: 10
+85:[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+86:[INFO CTS-0035]  Number of sinks covered: 2495.
+87:[INFO CTS-0018]     Created 325 clock buffers.
+88:[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+89:[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+90:[INFO CTS-0015]     Created 325 clock nets.
+92:[INFO CTS-0017]     Max level of the clock tree: 8.
+93:[INFO CTS-0098] Clock net "clk"
+94:[INFO CTS-0099]  Sinks 2682
+95:[INFO CTS-0100]  Leaf buffers 0
+96:[INFO CTS-0101]  Average sink wire length 234.94 um
+97:[INFO CTS-0102]  Path depth 4 - 4
+98:[INFO CTS-0207]  Dummy loads inserted 187
+100:===== 6. REPAIR CLOCK NETS =====
+102:===== 7. LEGALIZE CTS BUFFERS =====
+130:[WARNING EST-0018] wire capacitance for corner default is zero. Use the set_wire_rc command to set wire resistance and capacitance.
+141:   0.00    0.00   clock network delay (propagated)
+152:  35.39 10035.39   clock network delay (propagated)
+170:===== CTS COMPLETED =====
+
+========== 5. GLOBAL ROUTING RESULTS ==========
+9:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+========== 6. DETAILED ROUTING RESULTS ==========
+540:    Completing 80% with 374 violations.
+542:    Completing 90% with 374 violations.
+544:    Completing 100% with 268 violations.
+546:[INFO DRT-0199]   Number of violations = 268.
+548:Metal Spacing      135     63      8      1
+551:Total wire length = 259927 um.
+552:Total wire length on LAYER M1 = 0 um.
+553:Total wire length on LAYER MINT1 = 89447 um.
+554:Total wire length on LAYER MINT2 = 102483 um.
+555:Total wire length on LAYER MINT3 = 46358 um.
+556:Total wire length on LAYER MINT4 = 18653 um.
+557:Total wire length on LAYER MINT5 = 2985 um.
+572:[INFO DRT-0195] Start 8th optimization iteration.
+573:    Completing 10% with 268 violations.
+575:    Completing 20% with 268 violations.
+577:    Completing 30% with 223 violations.
+579:    Completing 40% with 223 violations.
+581:    Completing 50% with 223 violations.
+583:    Completing 60% with 190 violations.
+585:    Completing 70% with 190 violations.
+587:    Completing 80% with 131 violations.
+589:    Completing 90% with 131 violations.
+591:    Completing 100% with 104 violations.
+593:[INFO DRT-0199]   Number of violations = 104.
+595:Metal Spacing       50     18      4
+598:Total wire length = 259915 um.
+599:Total wire length on LAYER M1 = 0 um.
+600:Total wire length on LAYER MINT1 = 89370 um.
+601:Total wire length on LAYER MINT2 = 102422 um.
+602:Total wire length on LAYER MINT3 = 46388 um.
+603:Total wire length on LAYER MINT4 = 18710 um.
+604:Total wire length on LAYER MINT5 = 3024 um.
+619:[INFO DRT-0195] Start 9th optimization iteration.
+620:    Completing 10% with 104 violations.
+622:    Completing 20% with 104 violations.
+624:    Completing 30% with 79 violations.
+626:    Completing 40% with 79 violations.
+628:    Completing 50% with 79 violations.
+630:    Completing 60% with 60 violations.
+632:    Completing 70% with 60 violations.
+634:    Completing 80% with 55 violations.
+636:    Completing 90% with 55 violations.
+638:    Completing 100% with 48 violations.
+640:[INFO DRT-0199]   Number of violations = 48.
+642:Metal Spacing       21      9      1
+645:Total wire length = 259912 um.
+646:Total wire length on LAYER M1 = 0 um.
+647:Total wire length on LAYER MINT1 = 89336 um.
+648:Total wire length on LAYER MINT2 = 102400 um.
+649:Total wire length on LAYER MINT3 = 46408 um.
+650:Total wire length on LAYER MINT4 = 18737 um.
+651:Total wire length on LAYER MINT5 = 3029 um.
+667:    Completing 10% with 48 violations.
+669:    Completing 20% with 48 violations.
+671:    Completing 30% with 48 violations.
+673:    Completing 40% with 48 violations.
+675:    Completing 50% with 14 violations.
+677:    Completing 60% with 14 violations.
+679:    Completing 70% with 14 violations.
+681:    Completing 80% with 6 violations.
+683:    Completing 90% with 6 violations.
+685:    Completing 100% with 6 violations.
+687:[INFO DRT-0199]   Number of violations = 6.
+689:Metal Spacing        4      2
+691:Total wire length = 259915 um.
+692:Total wire length on LAYER M1 = 0 um.
+693:Total wire length on LAYER MINT1 = 89302 um.
+694:Total wire length on LAYER MINT2 = 102361 um.
+695:Total wire length on LAYER MINT3 = 46376 um.
+696:Total wire length on LAYER MINT4 = 18778 um.
+697:Total wire length on LAYER MINT5 = 3096 um.
+713:    Completing 20% with 6 violations.
+715:    Completing 50% with 6 violations.
+717:    Completing 70% with 2 violations.
+719:    Completing 100% with 2 violations.
+721:[INFO DRT-0199]   Number of violations = 2.
+723:Metal Spacing        2
+725:Total wire length = 259914 um.
+726:Total wire length on LAYER M1 = 0 um.
+727:Total wire length on LAYER MINT1 = 89302 um.
+728:Total wire length on LAYER MINT2 = 102361 um.
+729:Total wire length on LAYER MINT3 = 46376 um.
+730:Total wire length on LAYER MINT4 = 18778 um.
+731:Total wire length on LAYER MINT5 = 3096 um.
+747:    Completing 100% with 2 violations.
+749:[INFO DRT-0199]   Number of violations = 2.
+751:Metal Spacing        2
+753:Total wire length = 259914 um.
+754:Total wire length on LAYER M1 = 0 um.
+755:Total wire length on LAYER MINT1 = 89302 um.
+756:Total wire length on LAYER MINT2 = 102361 um.
+757:Total wire length on LAYER MINT3 = 46376 um.
+758:Total wire length on LAYER MINT4 = 18778 um.
+759:Total wire length on LAYER MINT5 = 3096 um.
+775:    Completing 10% with 2 violations.
+777:    Completing 20% with 2 violations.
+779:    Completing 30% with 2 violations.
+781:    Completing 40% with 2 violations.
+783:    Completing 50% with 2 violations.
+785:    Completing 60% with 2 violations.
+787:    Completing 70% with 2 violations.
+789:    Completing 80% with 2 violations.
+791:    Completing 90% with 2 violations.
+793:    Completing 100% with 0 violations.
+795:[INFO DRT-0199]   Number of violations = 0.
+797:Total wire length = 259913 um.
+798:Total wire length on LAYER M1 = 0 um.
+799:Total wire length on LAYER MINT1 = 89302 um.
+800:Total wire length on LAYER MINT2 = 102360 um.
+801:Total wire length on LAYER MINT3 = 46376 um.
+802:Total wire length on LAYER MINT4 = 18778 um.
+803:Total wire length on LAYER MINT5 = 3096 um.
+819:Total wire length = 259913 um.
+820:Total wire length on LAYER M1 = 0 um.
+821:Total wire length on LAYER MINT1 = 89302 um.
+822:Total wire length on LAYER MINT2 = 102360 um.
+823:Total wire length on LAYER MINT3 = 46376 um.
+824:Total wire length on LAYER MINT4 = 18778 um.
+825:Total wire length on LAYER MINT5 = 3096 um.
+846:===== DETAILED ROUTING COMPLETED =====
+
+========== 7. POST-ROUTE STA RESULTS ==========
+5:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+6:[WARNING EST-0018] wire capacitance for corner default is zero. Use the set_wire_rc command to set wire resistance and capacitance.
+12:   Delay     Time   Description
+15:   0.000    0.000   clock network delay (propagated)
+16:2000.000 2000.000 v input external delay
+26:  35.391 10035.392   clock network delay (propagated)
+30:  -7.860 9827.531   library setup time
+36:         7055.493   slack (MET)
+44:   Delay     Time   Description
+47:   0.000    0.000   clock network delay (propagated)
+48:2000.000 2000.000 v input external delay
+58:  35.711 10035.711   clock network delay (propagated)
+62:  -7.819 9827.892   library setup time
+68:         7055.853   slack (MET)
+76:   Delay     Time   Description
+79:   0.000    0.000   clock network delay (propagated)
+80:2000.000 2000.000 v input external delay
+90:  35.711 10035.711   clock network delay (propagated)
+94:  -7.819 9827.892   library setup time
+100:         7055.853   slack (MET)
+108:   Delay     Time   Description
+111:  36.075   36.075   clock network delay (propagated)
+121:  56.137   56.137   clock network delay (propagated)
+125:   3.923  252.816   library hold time
+131:         -197.368   slack (VIOLATED)
+134:worst slack max 7055.49
+135:worst slack min -197.37
+136:tns max 0.00
+143: 213.88 setup skew
+
+========== 8. PDN RESULTS ==========
+5:[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+6:[INFO PDN-0001] Inserting grid: m1_grid
+7:PDN_CHECK VDD iterms=79275 swires=1
+8:PDN_CHECK VSS iterms=79275 swires=1
+
+========== 9. GDS GENERATION RESULTS ==========
+1:Warning: DEF UNITS does not match reader DBU (DEF UNITS is 2000 and corresponds to a DBU of 0.0005, but reader DBU is set to 0.001) (line=5, cell=, file=rv32_npu_core_powered.def)
+2:Warning: No mapping for purpose 'OUTLINE' - layer is ignored (line=6, cell=, file=rv32_npu_core_powered.def)
+3:V1 shapes: 144319  VINT1 shapes: 94162 (need V1 > 100000 and VINT1 > 0)
+5:reader placement mismatches vs DEF (before rebuild): 0
+6:dbu: 0.001  top: rv32_npu_core  bbox um: (1.96,2.24;175.356,175.356)
+7:instances in GDS: 79275  (DEF: 79275 )
+8:placement mismatches vs DEF (final): 0
+9:cells whose GDS boundary differs from LEF size: []
+10:  layer 15/0 : 372653 shapes
+11:  layer 17/0 : 144319 shapes
+12:  layer 18/0 : 366039 shapes
+13:  layer 30/0 : 94162 shapes
+14:  layer 31/0 : 212858 shapes
+15:  layer 32/0 : 34074 shapes
+16:  layer 33/0 : 67029 shapes
+17:  layer 34/0 : 10788 shapes
+18:  layer 35/0 : 17955 shapes
+19:  layer 36/0 : 1089 shapes
+20:  layer 37/0 : 1716 shapes
+21:RESULT: OK
+
+========== 10. FINAL GDS FILE ==========
+-rwxrwxrwx 1 gouraroy gouraroy 31M Dec 19 15:28 pnr/results/rv32_npu_core.gds
+
+========== 11. AVAILABLE DATABASES ==========
+-rwxrwxrwx 1 gouraroy gouraroy 15M Dec 18 21:17 pnr/results/rv32_npu_core_cts.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 19 09:26 pnr/results/rv32_npu_core_cts_legal.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 18 22:39 pnr/results/rv32_npu_core_cts_tie_fixed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 15M Dec 18 19:28 pnr/results/rv32_npu_core_detailed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 41M Dec 19 14:26 pnr/results/rv32_npu_core_detailed_routed_viafix.odb
+-rwxrwxrwx 1 gouraroy gouraroy 51M Dec 19 14:47 pnr/results/rv32_npu_core_filled.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 18 21:32 pnr/results/rv32_npu_core_floorplan.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 18 22:35 pnr/results/rv32_npu_core_floorplan_tie_fixed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 15M Dec 18 19:28 pnr/results/rv32_npu_core_global.odb
+-rwxrwxrwx 1 gouraroy gouraroy 26M Dec 18 21:17 pnr/results/rv32_npu_core_global_routed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 27M Dec 18 22:41 pnr/results/rv32_npu_core_global_routed_tie_fixed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 27M Dec 19 09:16 pnr/results/rv32_npu_core_global_routed_tie_fixed_clean.odb
+-rwxrwxrwx 1 gouraroy gouraroy 27M Dec 18 22:50 pnr/results/rv32_npu_core_global_routed_tie_repaired.odb
+-rwxrwxrwx 1 gouraroy gouraroy 27M Dec 19 09:27 pnr/results/rv32_npu_core_global_routed_v2.odb
+-rwxrwxrwx 1 gouraroy gouraroy 27M Dec 19 09:58 pnr/results/rv32_npu_core_global_routed_viafix.odb
+-rwxrwxrwx 1 gouraroy gouraroy 15M Dec 18 19:38 pnr/results/rv32_npu_core_io_placed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 18 21:39 pnr/results/rv32_npu_core_placed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 16M Dec 18 22:36 pnr/results/rv32_npu_core_placed_tie_fixed.odb
+-rwxrwxrwx 1 gouraroy gouraroy 51M Dec 19 14:51 pnr/results/rv32_npu_core_powered.odb
+
+========== 12. AVAILABLE DEF FILES ==========
+-rwxrwxrwx 1 gouraroy gouraroy 4.3M Dec 18 21:17 pnr/results/rv32_npu_core_cts.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.6M Dec 18 22:39 pnr/results/rv32_npu_core_cts_tie_fixed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.3M Dec 18 19:28 pnr/results/rv32_npu_core_detailed.def
+-rwxrwxrwx 1 gouraroy gouraroy  27M Dec 19 14:26 pnr/results/rv32_npu_core_detailed_routed_viafix.def
+-rwxrwxrwx 1 gouraroy gouraroy  30M Dec 19 14:48 pnr/results/rv32_npu_core_filled.def
+-rwxrwxrwx 1 gouraroy gouraroy 3.5M Dec 18 21:32 pnr/results/rv32_npu_core_floorplan.def
+-rwxrwxrwx 1 gouraroy gouraroy 3.5M Dec 18 22:35 pnr/results/rv32_npu_core_floorplan_tie_fixed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.2M Dec 18 19:28 pnr/results/rv32_npu_core_global.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.3M Dec 18 21:17 pnr/results/rv32_npu_core_global_routed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.6M Dec 18 22:41 pnr/results/rv32_npu_core_global_routed_tie_fixed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.6M Dec 18 22:50 pnr/results/rv32_npu_core_global_routed_tie_repaired.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.6M Dec 19 09:27 pnr/results/rv32_npu_core_global_routed_v2.def
+-rwxrwxrwx 1 gouraroy gouraroy 3.4M Dec 18 19:38 pnr/results/rv32_npu_core_io_placed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.5M Dec 18 21:39 pnr/results/rv32_npu_core_placed.def
+-rwxrwxrwx 1 gouraroy gouraroy 4.5M Dec 18 22:36 pnr/results/rv32_npu_core_placed_tie_fixed.def
+-rwxrwxrwx 1 gouraroy gouraroy  30M Dec 19 14:51 pnr/results/rv32_npu_core_powered.def
+
+========== 13. AVAILABLE ROUTING GUIDES ==========
+-rwxrwxrwx 1 gouraroy gouraroy 8.7M Dec 18 21:17 pnr/results/rv32_npu_core_global_route.guide
+-rwxrwxrwx 1 gouraroy gouraroy 9.1M Dec 18 22:41 pnr/results/rv32_npu_core_global_route_tie_fixed.guide
+-rwxrwxrwx 1 gouraroy gouraroy 9.1M Dec 19 09:27 pnr/results/rv32_npu_core_global_route_v2.guide
+
+======================================================
+             REPORT COLLECTION FINISHED
+======================================================

@@ -1,0 +1,52 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: rst (input port clocked by core_clk)
+Endpoint: _59366_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+-------------------------------------------------------------------------------------
+                  100.0000    0.0000    0.0000   clock core_clk (rise edge)
+                              0.0000    0.0000   clock network delay (ideal)
+                           2000.0000 2000.0000 v input external delay
+   109   91.0804  100.0000    0.0000 2000.0000 v rst (in)
+                                                 rst (net)
+                  100.0000    0.0000 2000.0000 v _33848_/I (INV_X1)
+   257  259.4724  345.6098  208.7532 2208.7532 ^ _33848_/ZN (INV_X1)
+                                                 _24724_ (net)
+                  345.6098    0.0000 2208.7532 ^ _34162_/A1 (NAND2_X1)
+   310  272.2378  588.5712  393.2139 2601.9670 v _34162_/ZN (NAND2_X1)
+                                                 _25038_ (net)
+                  588.5712    0.0000 2601.9670 v _46568_/A2 (NOR2_X1)
+    53   53.7184  203.5419  159.2428 2761.2100 ^ _46568_/ZN (NOR2_X1)
+                                                 _09812_ (net)
+                  203.5419    0.0000 2761.2100 ^ _46577_/A2 (AND2_X1)
+     1    0.6225    5.5132   10.8287 2772.0386 ^ _46577_/Z (AND2_X1)
+                                                 _00999_ (net)
+                    5.5132    0.0000 2772.0386 ^ _59366_/D (DFFRNQ_X1)
+                                     2772.0386   data arrival time
+
+                  100.0000 10000.0000 10000.0000   clock core_clk (rise edge)
+                              0.0000 10000.0000   clock network delay (ideal)
+                           -200.0000 9800.0000   clock uncertainty
+                              0.0000 9800.0000   clock reconvergence pessimism
+                                     9800.0000 ^ _59366_/CLK (DFFRNQ_X1)
+                             -3.2636 9796.7363   library setup time
+                                     9796.7363   data required time
+-------------------------------------------------------------------------------------
+                                     9796.7363   data required time
+                                     -2772.0386   data arrival time
+-------------------------------------------------------------------------------------
+                                     7024.6973   slack (MET)
+
+
+worst slack max 7024.70
+tns max 0.00
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk              10000.00        0.00   5000.00

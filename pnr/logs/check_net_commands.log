@@ -1,0 +1,19 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+===== PROPERTY COMMAND HELP =====
+get_property
+   [-object_type library|liberty_library|cell|liberty_cell|instance|pin|net|port|clock|timing_arc]
+   object property 
+
+===== NET COMMAND HELP =====
+get_nets [-hierarchical] [-hsc separator] [-regexp] [-nocase] [-quiet]
+   [-filter expr] [-of_objects objects] [patterns] 
+
+===== REPORT NET HELP =====
+report_net [-scene scene] [-digits digits] net_path [> filename] [>> filename] 
+
+===== NET INSPECTION =====
+[ERROR STA-1570] No network has been linked.
+Error: check_net_commands.tcl, 11 STA-1570

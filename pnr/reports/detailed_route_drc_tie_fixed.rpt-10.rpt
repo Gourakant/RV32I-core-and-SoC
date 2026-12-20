@@ -1,0 +1,18 @@
+violation type: Metal Spacing
+	srcs: net:_11764_ net:u_core.rf\[24\][11]
+	bbox = (24.4880, 99.7580) - (24.5260, 99.7840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_11764_ net:u_core.rf\[24\][11]
+	bbox = (24.4980, 99.7580) - (24.5260, 99.7840) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_22334_
+	bbox = (82.2260, 78.7660) - (82.2640, 78.7920) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:_02780_
+	bbox = (129.6140, 85.2660) - (129.6400, 85.3040) on Layer MINT1
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[6]
+	bbox = (129.3200, 86.4560) - (129.3680, 86.4720) on Layer MINT2
+violation type: Metal Spacing
+	srcs: net:u_npu.a3_d3[6]
+	bbox = (129.3300, 86.4560) - (129.3580, 86.4720) on Layer MINT2

@@ -1,0 +1,26 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== READ LIBERTY =====
+
+===== LOAD FLOORPLAN DATABASE =====
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== READ SDC =====
+
+===== PLACE I/O PINS =====
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 5332
+[INFO PPL-0002] Number of I/O             360
+[INFO PPL-0003] Number of I/O w/sink      360
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 33341.60 um.
+
+===== SAVE I/O PIN PLACEMENT =====
+
+===== I/O PIN PLACEMENT COMPLETED =====

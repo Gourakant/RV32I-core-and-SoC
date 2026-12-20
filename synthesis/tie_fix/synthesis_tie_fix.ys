@@ -1,0 +1,20 @@
+read_verilog pe.v npu.v rv32_core.v rv32_npu_core.v
+
+hierarchy -check -top rv32_npu_core
+
+synth -top rv32_npu_core -flatten -noabc
+
+dfflibmap -liberty 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/front_end/timing_power_noise/NLDM/NanGate_15nm_OCL_typical_conditional_nldm.lib
+
+abc -liberty 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/front_end/timing_power_noise/NLDM/NanGate_15nm_OCL_typical_conditional_nldm.lib
+
+hilomap -hicell TIEH Z -locell TIEL ZN
+
+read_liberty -lib 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/front_end/timing_power_noise/NLDM/NanGate_15nm_OCL_typical_conditional_nldm.lib
+
+clean
+check -assert
+stat -liberty 15nm/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/NanGate_15nm_OCL_v0.1_2014_06_Apache.A/front_end/timing_power_noise/NLDM/NanGate_15nm_OCL_typical_conditional_nldm.lib
+
+write_verilog -noattr synthesis/tie_fix/rv32_npu_core_tie_fixed.v
+write_json synthesis/tie_fix/rv32_npu_core_tie_fixed.json

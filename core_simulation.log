@@ -1,0 +1,3 @@
+tb_core: 205 checks, 0 errors
+tb_core: PASS
+tb_core.v:331: $finish called at 14170000 (1ps)

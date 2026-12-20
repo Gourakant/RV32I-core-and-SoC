@@ -1,0 +1,21 @@
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 2000 and corresponds to a DBU of 0.0005, but reader DBU is set to 0.001) (line=5, cell=, file=rv32_npu_core_powered.def)
+Warning: No mapping for purpose 'OUTLINE' - layer is ignored (line=6, cell=, file=rv32_npu_core_powered.def)
+V1 shapes: 144319  VINT1 shapes: 94162 (need V1 > 100000 and VINT1 > 0)
+DEF components: 79275  distinct macros: 35
+reader placement mismatches vs DEF (before rebuild): 0
+dbu: 0.001  top: rv32_npu_core  bbox um: (1.96,2.24;175.356,175.356)
+instances in GDS: 79275  (DEF: 79275 )
+placement mismatches vs DEF (final): 0
+cells whose GDS boundary differs from LEF size: []
+  layer 15/0 : 372653 shapes
+  layer 17/0 : 144319 shapes
+  layer 18/0 : 366039 shapes
+  layer 30/0 : 94162 shapes
+  layer 31/0 : 212858 shapes
+  layer 32/0 : 34074 shapes
+  layer 33/0 : 67029 shapes
+  layer 34/0 : 10788 shapes
+  layer 35/0 : 17955 shapes
+  layer 36/0 : 1089 shapes
+  layer 37/0 : 1716 shapes
+RESULT: OK

@@ -1,0 +1,11 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== GENERATE M1 + MINT1 GRID =====
+[INFO PDN-0001] Inserting grid: mint1_test_grid
+[WARNING PDN-0178] Remaining channel (2.0480, 2.2760) - (170.6240, 170.5240) on M1 for nets: VDD, VSS
+[ERROR PDN-0179] Unable to repair all channels.
+Error: pdn_mint1_via_diag.tcl, 29 PDN-0179

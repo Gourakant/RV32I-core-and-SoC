@@ -1,0 +1,121 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+added via V1_BAR_L
+added via V1_BAR_S
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     13
+Number of macros:     76
+Number of vias:       7
+Number of viarulegen: 32
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _10389_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _15616_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _15619_ has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _15627_ has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24589_ has 469 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24591_ has 249 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24594_ has 472 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24596_ has 256 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24599_ has 467 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24601_ has 251 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _24724_ has 258 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _25037_ has 439 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _25038_ has 311 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _26118_ has 200 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _26119_ has 263 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _26120_ has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rst has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[11] has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[15] has 271 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[16] has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[17] has 563 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[18] has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[19] has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[20] has 266 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[21] has 177 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[22] has 561 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[24] has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[7] has 267 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[8] has 168 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_core.ifid_instr[9] has 564 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.cfg_ctrl[0] has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.cfg_ctrl[1] has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.cfg_ctrl[3] has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.cnt[0] has 178 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.cnt[1] has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net u_npu.fetch has 138 pins which may impact routing performance. Consider optimization.
+
+Design:                   rv32_npu_core
+Die area:                 ( 0 0 ) ( 350712 350712 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     34733
+Number of terminals:      360
+Number of snets:          0
+Number of nets:           34708
+
+[INFO DRT-0167] List of default vias:
+  Layer VINT1
+    default via: VINT1_0
+  Layer VINT2
+    default via: VINT2_0
+  Layer VINT3
+    default via: VINT3_0
+  Layer VINT4
+    default via: VINT4_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 59.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete ACT.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete MINT1.
+[INFO DRT-0024]   Complete VINT1.
+[INFO DRT-0024]   Complete MINT2.
+[INFO DRT-0024]   Complete VINT2.
+[INFO DRT-0024]   Complete MINT3.
+[INFO DRT-0024]   Complete VINT3.
+[INFO DRT-0024]   Complete MINT4.
+[INFO DRT-0024]   Complete VINT4.
+[INFO DRT-0024]   Complete MINT5.
+[INFO DRT-0033] ACT shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 546117.
+[INFO DRT-0033] V1 shape region query size = 25682.
+[INFO DRT-0033] MINT1 shape region query size = 10546.
+[INFO DRT-0033] VINT1 shape region query size = 0.
+[INFO DRT-0033] MINT2 shape region query size = 160.
+[INFO DRT-0033] VINT2 shape region query size = 0.
+[INFO DRT-0033] MINT3 shape region query size = 0.
+[INFO DRT-0033] VINT3 shape region query size = 0.
+[INFO DRT-0033] MINT4 shape region query size = 0.
+[INFO DRT-0033] VINT4 shape region query size = 0.
+[INFO DRT-0033] MINT5 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 314 pins.
+[INFO DRT-0081]   Complete 59 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0084]   Complete 18987 groups.
+#scanned instances     = 34733
+#unique  instances     = 59
+#stdCellGenAp          = 1303
+#stdCellValidPlanarAp  = 30
+#stdCellValidViaAp     = 1269
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 114217
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:15:01, elapsed time = 00:15:01, memory = 219.04 (MB), peak = 229.70 (MB)
+PA_RESULT rc=0
+PA_MSG 

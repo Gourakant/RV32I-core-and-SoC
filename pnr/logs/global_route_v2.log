@@ -1,0 +1,21 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD LIBRARY =====
+
+===== LOAD CTS DATABASE =====
+[WARNING ORD-2001] LEF macro TIEL pin Z missing from liberty cell.
+
+===== LOAD SDC =====
+
+===== SET ROUTING LAYERS =====
+
+===== CHECK PLACEMENT =====
+
+===== START GLOBAL ROUTING =====
+
+===== SAVE GLOBAL ROUTING DATABASE =====
+
+===== GLOBAL ROUTING COMPLETED =====
